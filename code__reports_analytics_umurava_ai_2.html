@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reports &amp; Analytics - Umurava AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#1A73E8",
+                        "on-primary": "#ffffff",
+                        background: "#F8FAFC",
+                        surface: "#ffffff",
+                        "on-surface": "#1E293B",
+                        "surface-container": "#F1F5F9",
+                        outline: "#E2E8F0",
+                        "outline-variant": "#CBD5E1"
+                    },
+                    fontFamily: {
+                        body: ["Inter", "sans-serif"],
+                        headline: ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "xxl": "1rem"
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/10">
+<!-- SideNavBar -->
+<!-- SideNavBar (260px) -->
+<aside class="w-[260px] h-screen fixed left-0 top-0 bg-slate-50/80 backdrop-blur-xl flex flex-col p-6 space-y-8 z-50 border-r-0">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-[#103588] rounded-lg flex items-center justify-center">
+<img alt="Umurava Logo" class="w-8 h-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDnDP96E1CdmsEP8uawCsgkaoKAfsIto0JXhuCrFsU96N_K7QXknMATb2hC7zQx_ty-Muy7PpNe9gvsitPtAGG78hDU0OlwbAIIr4lVTerS_bSShgT6B_Y8oxn-OfTgPiL4jSTya1tBU1zR-AHJd2GIzK7Tco7ivIu289eqeq8-1PHGTaQesajtfjEHtiJPcBNAMryz1OyGcyJCp9acupSY-TalyHYFyk6zM8iBtSHxBoTXW8b-YpSAoATxNzq5j5o754wvVw2OjU"/>
+</div>
+<div>
+<h1 class="text-xl font-bold font-syne text-[#103588] leading-tight">Umurava AI</h1>
+<p class="text-[10px] font-epilogue uppercase tracking-tight text-slate-500 font-semibold">Talent Screener</p>
+</div>
+</div>
+<nav class="flex-1 flex flex-col space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-[#103588] font-semibold bg-white/50 rounded-lg transition-all scale-95 active:scale-90 duration-200" href="./code__dashboard_umurava_ai_1.html">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-epilogue text-sm tracking-tight">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all"  href="./code__jobs_list.html">
+    
+    <span class="material-symbols-outlined" data-icon="work">work</span>
+    
+        <span class="font-epilogue text-sm tracking-tight">Jobs</span>
+    
+</a>
+<!-- <a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="font-epilogue text-sm tracking-tight">Talent Pool</span>
+</a> -->
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="./code__interview_list.html">
+<span class="material-symbols-outlined" data-icon="video_chat">video_chat</span>
+<span class="font-epilogue text-sm tracking-tight">Interviews</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="./code__reports_analytics_umurava_ai_2.html">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-epilogue text-sm tracking-tight">Reports</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 hover:text-primary hover:bg-slate-50 transition-colors group" href="./code__screening_results_umurava_ai_1.html">
+<span class="material-symbols-outlined">psychology</span>
+<span class="font-headline tracking-tight">Screening Results</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="./code__settings_umurava_ai_1.html">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-epilogue text-sm tracking-tight">Settings</span>
+</a>
+</nav>
+<div class="pt-6 mt-auto border-t border-slate-200/50 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-epilogue text-sm tracking-tight">Support</span>
+</a>
+<div class="flex items-center gap-3 px-4 py-4 mt-2">
+<img alt="Recruiter Avatar" class="w-10 h-10 rounded-full object-cover border-2 border-white shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVt_4X9ngiCMfIWCkl5P5N_tpkYFt7SUzOPK5VujhP0tshyOJOo0nArrm2vnUIqOiqlFgRAg2Pm0r5YVfnhc4DJYwqOlUrtd-i0iiAjdkvAuAdiRCg6Jc0C2bFh6suC7hwlrJL4chU8shREImFSNBoHHztRxAuDQY-VlHFOVWfFcuZRFE-Z1xE3IdzUMdSJath4MKQDHdWd_zXYJ_p-k7YvvTz1SQMt9w-HHbPxP4mjAIN5k6Q5zYIzGnN7EAmiUh1snFizqmE3Ek"/>
+<div class="flex flex-col">
+<span class="text-sm font-bold font-epilogue tracking-tight truncate">Marcus Chen</span>
+<span class="text-[10px] text-slate-400 font-medium">Head of Recruitment</span>
+</div>
+<a href="./code__login_umurava_ai_1.html">
+
+    <button class="ml-auto text-slate-400 hover:text-error transition-colors">
+        
+        <span class="material-symbols-outlined" data-icon="logout">logout</span>
+    </button>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Shell -->
+<main class="ml-64 min-h-screen">
+<!-- TopNavBar -->
+<header class="sticky top-0 right-0 h-16 flex items-center justify-between px-8 z-40 bg-white border-b border-outline">
+<div class="flex items-center gap-4">
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors" data-icon="search">search</span>
+<input class="pl-10 pr-4 py-2 bg-slate-50 border border-outline rounded-lg text-sm w-80 focus:ring-2 focus:ring-primary/20 focus:border-primary focus:bg-white transition-all outline-none" placeholder="Search analytics..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-slate-50 text-slate-500 rounded-lg transition-colors relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2.5 right-2.5 w-2 h-2 bg-red-500 rounded-full border-2 border-white"></span>
+</button>
+<div class="h-8 w-px bg-outline"></div>
+<div class="flex items-center gap-3 cursor-pointer group">
+<div class="text-right hidden sm:block">
+<p class="text-sm font-bold text-on-surface">Sarah Miller</p>
+<p class="text-[11px] text-slate-500 font-medium">Head of Talent</p>
+</div>
+<img alt="Profile" class="w-9 h-9 rounded-lg object-cover ring-2 ring-transparent group-hover:ring-primary/10 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMpG1_bQLlacN_0ILFXaxhZ6ONwKU_4Q2ucDr-t3hIuyaXjoEGHzKpBXX7AhfpkzRoafk_EMWBHeWhOua1bfx4CQmZE4ui_P6SU8xxmU7d6D9caD6sJDIqafCavFjZsKQcQ5ZX--xPzbLPIVSKbFX7wiVAkAVS9YxUenI40-2HKPwgcNAPWX3O6G6T8ekClAV7ZRrWa3QdaXpTXXqf4r805lL0Q1crCcky4ejeSBoQTgPTjQ6gdZx-8epabRLf62qmzJVL9gc8g0c"/>
+</div>
+</div>
+</header>
+<!-- Page Content -->
+<div class="p-8 max-w-7xl mx-auto space-y-8">
+<!-- Page Header -->
+<div class="flex items-center justify-between">
+<div>
+<h2 class="text-2xl font-bold text-on-surface">Reports &amp; Analytics</h2>
+<p class="text-slate-500 text-sm mt-1">Measuring hiring efficiency and talent quality across all pipelines.</p>
+</div>
+<button class="flex items-center gap-2 px-4 py-2 bg-white text-slate-700 font-semibold text-sm rounded-lg border border-outline hover:bg-slate-50 transition-all shadow-sm">
+<span class="material-symbols-outlined text-lg" data-icon="download">download</span>
+<span>Export CSV</span>
+</button>
+</div>
+<!-- Metrics -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<div class="bg-white p-6 rounded-xl border border-outline shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="w-10 h-10 bg-blue-50 text-primary rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="quickreply">quickreply</span>
+</div>
+<span class="text-xs font-semibold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full">+12%</span>
+</div>
+<p class="text-slate-500 text-xs font-semibold uppercase tracking-wider mb-1">Total Screenings</p>
+<p class="text-2xl font-bold text-on-surface">1,482</p>
+</div>
+<div class="bg-white p-6 rounded-xl border border-outline shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="w-10 h-10 bg-purple-50 text-purple-600 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="verified">verified</span>
+</div>
+<span class="text-xs font-semibold text-slate-400 bg-slate-50 px-2 py-0.5 rounded-full">Steady</span>
+</div>
+<p class="text-slate-500 text-xs font-semibold uppercase tracking-wider mb-1">Avg Match Score</p>
+<p class="text-2xl font-bold text-on-surface">84%</p>
+</div>
+<div class="bg-white p-6 rounded-xl border border-outline shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="w-10 h-10 bg-indigo-50 text-indigo-600 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+</div>
+<span class="text-xs font-semibold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full">+42h</span>
+</div>
+<p class="text-slate-500 text-xs font-semibold uppercase tracking-wider mb-1">Time Saved</p>
+<p class="text-2xl font-bold text-on-surface">240 hrs</p>
+</div>
+<div class="bg-white p-6 rounded-xl border border-outline shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="task_alt">task_alt</span>
+</div>
+<span class="text-xs font-semibold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full">+5%</span>
+</div>
+<p class="text-slate-500 text-xs font-semibold uppercase tracking-wider mb-1">Completion Rate</p>
+<p class="text-2xl font-bold text-on-surface">92%</p>
+</div>
+</div>
+<!-- Charts Section -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Bar Chart -->
+<div class="lg:col-span-2 bg-white p-6 rounded-xl border border-outline shadow-sm">
+<div class="flex items-center justify-between mb-6">
+<div>
+<h3 class="font-bold text-on-surface">Applications per Job</h3>
+<p class="text-xs text-slate-500">Activity over the last 30 days</p>
+</div>
+<select class="bg-slate-50 border border-outline rounded-lg text-xs font-semibold text-slate-600 px-3 py-1.5 focus:ring-1 focus:ring-primary focus:border-primary outline-none cursor-pointer transition-all">
+<option>Last 30 Days</option>
+<option>Last 90 Days</option>
+</select>
+</div>
+<div class="h-64 flex items-end justify-between gap-4 px-2">
+<div class="w-full flex flex-col items-center group">
+<div class="w-full bg-slate-100 rounded-t-lg group-hover:bg-primary/40 transition-colors" style="height: 60%"></div>
+<span class="text-[10px] text-slate-400 mt-2 font-medium uppercase">W1</span>
+</div>
+<div class="w-full flex flex-col items-center group">
+<div class="w-full bg-slate-100 rounded-t-lg group-hover:bg-primary/40 transition-colors" style="height: 45%"></div>
+<span class="text-[10px] text-slate-400 mt-2 font-medium uppercase">W2</span>
+</div>
+<div class="w-full flex flex-col items-center group">
+<div class="w-full bg-primary rounded-t-lg" style="height: 85%"></div>
+<span class="text-[10px] text-on-surface mt-2 font-bold uppercase">W3</span>
+</div>
+<div class="w-full flex flex-col items-center group">
+<div class="w-full bg-slate-100 rounded-t-lg group-hover:bg-primary/40 transition-colors" style="height: 70%"></div>
+<span class="text-[10px] text-slate-400 mt-2 font-medium uppercase">W4</span>
+</div>
+<div class="w-full flex flex-col items-center group">
+<div class="w-full bg-slate-100 rounded-t-lg group-hover:bg-primary/40 transition-colors" style="height: 35%"></div>
+<span class="text-[10px] text-slate-400 mt-2 font-medium uppercase">W5</span>
+</div>
+<div class="w-full flex flex-col items-center group">
+<div class="w-full bg-slate-100 rounded-t-lg group-hover:bg-primary/40 transition-colors" style="height: 55%"></div>
+<span class="text-[10px] text-slate-400 mt-2 font-medium uppercase">W6</span>
+</div>
+</div>
+</div>
+<!-- Donut Chart -->
+<div class="bg-white p-6 rounded-xl border border-outline shadow-sm">
+<h3 class="font-bold text-on-surface mb-6">Shortlist Outcomes</h3>
+<div class="relative flex justify-center py-4">
+<div class="w-44 h-44 rounded-full border-[20px] border-slate-50 flex items-center justify-center relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-full border-[20px] border-primary rounded-full" style="clip-path: polygon(50% 0, 100% 0, 100% 50%, 50% 50%)"></div>
+<div class="absolute top-0 left-0 w-full h-full border-[20px] border-indigo-600 rounded-full" style="clip-path: polygon(100% 50%, 100% 100%, 50% 100%, 50% 50%)"></div>
+<div class="flex flex-col items-center">
+<span class="text-2xl font-bold text-on-surface">642</span>
+<span class="text-[10px] uppercase font-bold text-slate-400">Total</span>
+</div>
+</div>
+</div>
+<div class="mt-6 space-y-3">
+<div class="flex items-center justify-between text-xs">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 bg-primary rounded-full"></span>
+<span class="text-slate-600 font-medium">Interviewed</span>
+</div>
+<span class="font-bold text-on-surface">45%</span>
+</div>
+<div class="flex items-center justify-between text-xs">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 bg-indigo-600 rounded-full"></span>
+<span class="text-slate-600 font-medium">Rejected</span>
+</div>
+<span class="font-bold text-on-surface">30%</span>
+</div>
+<div class="flex items-center justify-between text-xs">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 bg-slate-200 rounded-full"></span>
+<span class="text-slate-600 font-medium">Pending</span>
+</div>
+<span class="font-bold text-on-surface">25%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Screening History Table -->
+<div class="bg-white rounded-xl border border-outline shadow-sm overflow-hidden">
+<div class="p-4 px-6 border-b border-outline flex items-center justify-between">
+<h3 class="font-bold text-on-surface">Recent Screening History</h3>
+<div class="flex gap-2">
+<button class="p-1.5 hover:bg-slate-50 rounded text-slate-500 transition-colors"><span class="material-symbols-outlined text-xl">filter_list</span></button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse">
+<thead>
+<tr class="bg-slate-50/50">
+<th class="px-6 py-3.5 text-left text-[11px] font-bold text-slate-500 uppercase tracking-wider">Job Role</th>
+<th class="px-6 py-3.5 text-left text-[11px] font-bold text-slate-500 uppercase tracking-wider">Date</th>
+<th class="px-6 py-3.5 text-center text-[11px] font-bold text-slate-500 uppercase tracking-wider">Applicants</th>
+<th class="px-6 py-3.5 text-center text-[11px] font-bold text-slate-500 uppercase tracking-wider">Shortlisted</th>
+<th class="px-6 py-3.5 text-center text-[11px] font-bold text-slate-500 uppercase tracking-wider">Avg Score</th>
+<th class="px-6 py-3.5 text-right text-[11px] font-bold text-slate-500 uppercase tracking-wider">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline">
+<tr class="hover:bg-slate-50/50 transition-colors">
+<td class="px-6 py-4">
+<div class="font-semibold text-on-surface text-sm">Senior Product Designer</div>
+<div class="text-[11px] text-slate-400">ID: #DES-942</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-600 font-medium">Oct 12, 2023</td>
+<td class="px-6 py-4 text-center text-sm font-semibold text-on-surface">124</td>
+<td class="px-6 py-4 text-center">
+<span class="px-2 py-0.5 bg-blue-50 text-primary rounded-full text-[11px] font-bold">18</span>
+</td>
+<td class="px-6 py-4 text-center">
+<div class="flex items-center justify-center gap-1.5">
+<span class="w-1.5 h-1.5 bg-emerald-500 rounded-full"></span>
+<span class="font-bold text-on-surface text-sm">88%</span>
+</div>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="text-primary font-bold text-xs hover:text-blue-700 transition-colors">View Details</button>
+</td>
+</tr>
+<tr class="hover:bg-slate-50/50 transition-colors">
+<td class="px-6 py-4">
+<div class="font-semibold text-on-surface text-sm">Frontend Engineer (React)</div>
+<div class="text-[11px] text-slate-400">ID: #ENG-102</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-600 font-medium">Oct 10, 2023</td>
+<td class="px-6 py-4 text-center text-sm font-semibold text-on-surface">312</td>
+<td class="px-6 py-4 text-center">
+<span class="px-2 py-0.5 bg-blue-50 text-primary rounded-full text-[11px] font-bold">24</span>
+</td>
+<td class="px-6 py-4 text-center">
+<div class="flex items-center justify-center gap-1.5">
+<span class="w-1.5 h-1.5 bg-emerald-500 rounded-full"></span>
+<span class="font-bold text-on-surface text-sm">82%</span>
+</div>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="text-primary font-bold text-xs hover:text-blue-700 transition-colors">View Details</button>
+</td>
+</tr>
+<tr class="hover:bg-slate-50/50 transition-colors">
+<td class="px-6 py-4">
+<div class="font-semibold text-on-surface text-sm">Data Analyst</div>
+<div class="text-[11px] text-slate-400">ID: #DAT-088</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-600 font-medium">Oct 08, 2023</td>
+<td class="px-6 py-4 text-center text-sm font-semibold text-on-surface">86</td>
+<td class="px-6 py-4 text-center">
+<span class="px-2 py-0.5 bg-blue-50 text-primary rounded-full text-[11px] font-bold">12</span>
+</td>
+<td class="px-6 py-4 text-center">
+<div class="flex items-center justify-center gap-1.5">
+<span class="w-1.5 h-1.5 bg-amber-400 rounded-full"></span>
+<span class="font-bold text-on-surface text-sm">76%</span>
+</div>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="text-primary font-bold text-xs hover:text-blue-700 transition-colors">View Details</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="px-6 py-4 bg-slate-50/50 border-t border-outline flex items-center justify-between">
+<p class="text-[11px] text-slate-500 font-medium uppercase tracking-wider">Showing 1-10 of 148 items</p>
+<div class="flex gap-2">
+<button class="p-1 border border-outline rounded bg-white text-slate-400 hover:text-primary transition-colors disabled:opacity-50"><span class="material-symbols-outlined text-lg">chevron_left</span></button>
+<button class="p-1 border border-outline rounded bg-white text-slate-400 hover:text-primary transition-colors"><span class="material-symbols-outlined text-lg">chevron_right</span></button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

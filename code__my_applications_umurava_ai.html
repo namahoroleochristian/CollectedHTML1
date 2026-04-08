@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;family=Epilogue:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-high": "#e6e8ec",
+            "outline-variant": "#c4c6d3",
+            "tertiary-fixed-dim": "#d0bcff",
+            "secondary-fixed-dim": "#b7c4ff",
+            "surface-bright": "#f7f9fd",
+            "on-tertiary-fixed-variant": "#5516be",
+            "on-primary-container": "#b3c4ff",
+            "error": "#ba1a1a",
+            "tertiary-container": "#612aca",
+            "on-error": "#ffffff",
+            "outline": "#747683",
+            "primary-fixed": "#dbe1ff",
+            "tertiary-fixed": "#e9ddff",
+            "primary-fixed-dim": "#b4c5ff",
+            "surface-container-highest": "#e0e3e6",
+            "on-secondary-fixed-variant": "#143ca9",
+            "surface-container-lowest": "#ffffff",
+            "background": "#f7f9fd",
+            "on-tertiary-fixed": "#23005c",
+            "on-secondary": "#ffffff",
+            "primary": "#103588",
+            "on-primary-fixed": "#00174c",
+            "surface-container": "#eceef2",
+            "on-background": "#181c1f",
+            "surface-tint": "#3d5aad",
+            "surface": "#f7f9fd",
+            "on-primary-fixed-variant": "#214194",
+            "on-surface-variant": "#444651",
+            "inverse-on-surface": "#eff1f5",
+            "surface-dim": "#d8dade",
+            "inverse-surface": "#2d3134",
+            "tertiary": "#4800ad",
+            "error-container": "#ffdad6",
+            "on-tertiary-container": "#d0bbff",
+            "surface-container-low": "#f2f4f8",
+            "on-tertiary": "#ffffff",
+            "on-error-container": "#93000a",
+            "secondary-fixed": "#dce1ff",
+            "on-secondary-fixed": "#001551",
+            "surface-variant": "#e0e3e6",
+            "primary-container": "#2f4da0",
+            "on-secondary-container": "#00257c",
+            "on-surface": "#181c1f",
+            "secondary": "#3556c2",
+            "secondary-container": "#718ffe",
+            "on-primary": "#ffffff",
+            "inverse-primary": "#b4c5ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "headline": ["Syne", "sans-serif"],
+            "body": ["Epilogue", "sans-serif"],
+            "label": ["Manrope", "sans-serif"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      line-height: 1;
+    }
+    .glass-nav {
+      backdrop-filter: blur(12px);
+    }
+    .ghost-border {
+      outline: 1px solid rgba(116, 118, 131, 0.15);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-white">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-full w-[260px] z-50 bg-[#f2f4f8] dark:bg-[#121417] backdrop-blur-xl flex flex-col py-8 px-4 h-full gap-y-6">
+<div class="flex flex-col gap-1 px-2">
+<h1 class="font-['Syne'] font-extrabold text-[#103588] dark:text-white tracking-tight text-xl">Umurava AI</h1>
+<p class="font-['Epilogue'] font-medium text-[0.8rem] text-slate-500">Talent Portal</p>
+</div>
+<nav class="flex-1 space-y-2 no-border">
+<a class="flex items-center gap-3 px-4 py-3 bg-[#ffffff] dark:bg-[#1f2428] text-[#103588] dark:text-white rounded-lg shadow-sm font-semibold hover:translate-x-1 duration-200" href="./code__jobseeker_dashboard.html">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-['Epilogue'] font-medium text-[0.875rem]">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 opacity-80 hover:bg-[#ffffff]/50 dark:hover:bg-slate-800 hover:opacity-100 transition-all duration-300 hover:translate-x-1" href="./code__my_profile_umurava_ai.html">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-['Epilogue'] font-medium text-[0.875rem]">Profile</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 opacity-80 hover:bg-[#ffffff]/50 dark:hover:bg-slate-800 hover:opacity-100 transition-all duration-300 hover:translate-x-1" href="./bwoser-jobs.html">
+<span class="material-symbols-outlined">search</span>
+<span class="font-['Epilogue'] font-medium text-[0.875rem]">Browse Jobs</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 opacity-80 hover:bg-[#ffffff]/50 dark:hover:bg-slate-800 hover:opacity-100 transition-all duration-300 hover:translate-x-1" href="./code__my_applications_umurava_ai.html">
+<span class="material-symbols-outlined">assignment</span>
+<span class="font-['Epilogue'] font-medium text-[0.875rem]">My Applications</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 opacity-80 hover:bg-[#ffffff]/50 dark:hover:bg-slate-800 hover:opacity-100 transition-all duration-300 hover:translate-x-1" href="./code__my_interviews_umurava_ai.html">
+<span class="material-symbols-outlined">event_note</span>
+<span class="font-['Epilogue'] font-medium text-[0.875rem]">Interviews</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 opacity-80 hover:bg-[#ffffff]/50 dark:hover:bg-slate-800 hover:opacity-100 transition-all duration-300 hover:translate-x-1" href="./code__my_profile_umurava_ai.html">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-['Epilogue'] font-medium text-[0.875rem]">Settings</span>
+</a>
+</nav>
+<div class="mt-auto px-2">
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-white py-3 rounded-xl font-semibold shadow-lg hover:shadow-primary/20 transition-all active:scale-95">
+                Get AI Matched
+            </button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-[260px] min-h-screen relative">
+<!-- TopNavBar -->
+<header class="fixed top-0 right-0 left-[260px] z-40 h-16 bg-[#f7f9fd]/80 dark:bg-[#181c1f]/80 backdrop-blur-md shadow-[0_8px_32px_rgba(16,53,136,0.06)] flex items-center justify-between px-8">
+<div class="flex items-center gap-4 flex-1">
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-sm">search</span>
+<input class="w-full bg-surface-container-high border-none rounded-lg py-2 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Search applications..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">notifications</span>
+<span class="material-symbols-outlined text-primary text-xl">help_outline</span>
+</div>
+<div class="h-8 w-px bg-outline-variant/30"></div>
+<div class="flex items-center gap-3">
+<span class="text-sm font-['Epilogue'] tracking-tight text-[#103588]">Welcome back, Alex</span>
+<img alt="User Profile Avatar" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/10" data-alt="close-up portrait of a professional young man with a friendly expression in a modern office environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPVyilnU7_EMAI0xrivHXBPjMTWuDFAlSfQKLoLQaqLVpEhfIjBo7eTvOh2Wek1hQt0DNUNsAgWNqAhdn_cIhawZtSYfqXErdU8t_Sg_GhqEmUqwrN_1viVtOk9M9jbAZyDhWSH5ffPPWUBJnu7EUQtjbnFz47xQ8R6dUyorOrMBqLvmTEJsa6C35_D29m9D2xaev34Qs8LX93kbzYDhQns2XV4fyl-WvDMhM_DvCScA1E0doX99tvWonUiQfQ2rWd_XVsIrdPIzk"/>
+</div>
+</div>
+</header>
+<!-- Canvas -->
+<div class="pt-24 pb-12 px-10">
+<!-- Header Section -->
+<div class="mb-10 flex justify-between items-end">
+<div>
+<h2 class="font-headline font-bold text-4xl text-on-surface tracking-tighter mb-2">My Applications</h2>
+<p class="text-on-surface-variant font-medium">Track and manage your career journey with Umurava AI.</p>
+</div>
+<div class="flex items-center gap-4">
+<button class="px-5 py-2.5 rounded-xl ghost-border text-primary font-semibold flex items-center gap-2 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+            Sort: Newest
+          </button>
+</div>
+</div>
+<!-- Filter Tabs -->
+<div class="flex items-center gap-2 mb-8 bg-surface-container-low p-1.5 rounded-2xl w-fit">
+<button class="px-6 py-2 rounded-xl bg-surface-container-lowest shadow-sm text-primary font-bold text-sm transition-all">All</button>
+<button class="px-6 py-2 rounded-xl text-on-surface-variant font-medium text-sm hover:text-primary transition-all">Applied</button>
+<button class="px-6 py-2 rounded-xl text-on-surface-variant font-medium text-sm hover:text-primary transition-all">Under Review</button>
+<button class="px-6 py-2 rounded-xl text-on-surface-variant font-medium text-sm hover:text-primary transition-all">Shortlisted</button>
+<button class="px-6 py-2 rounded-xl text-on-surface-variant font-medium text-sm hover:text-primary transition-all">Interview</button>
+<button class="px-6 py-2 rounded-xl text-on-surface-variant font-medium text-sm hover:text-primary transition-all">Rejected</button>
+</div>
+<!-- Application Bento Grid -->
+<div class="grid grid-cols-1 xl:grid-cols-2 gap-6">
+<!-- Application Card 1 -->
+<div class="group relative bg-surface-container-lowest p-8 rounded-[1.5rem] shadow-[0_8px_32px_rgba(16,53,136,0.04)] hover:shadow-[0_8px_32px_rgba(16,53,136,0.08)] transition-all duration-300 cursor-pointer overflow-hidden border border-transparent hover:border-primary/5">
+<div class="flex justify-between items-start mb-8">
+<div class="flex gap-4">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center overflow-hidden">
+<img alt="Company Logo" class="w-10 h-10 object-contain" data-alt="clean minimalist tech company logo with geometric shapes and professional branding" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnKGXMxnveWO73q90MA6fOVRvOaj5OlwjKvYLKwJ0AEQobZPswaZ2xd9hUytaYY4qLzAXTB_LN3rRk_Pbx7z6qE43HENE4woRUDXxIIpy1SClgbl13ExglV8ojJKXz3VQlR7QnloRrgjHBkjv1gFGoton4AM2520OcErJsmgA8FsKmJRx4r7cDPBtHGucyaNWl7sXZ7IltS4mWJ4L5coMyTh4zFr1KZVTeA93SoLaPdxYOryWdY7z0Um6JoIjI5gebTIxTlkv-Qfk"/>
+</div>
+<div>
+<h3 class="font-headline font-bold text-xl text-primary leading-tight">Senior Product Designer</h3>
+<p class="text-on-surface-variant font-medium text-sm">DesignFlow Systems • Applied Oct 12, 2023</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<span class="px-3 py-1 bg-secondary-container/20 text-secondary font-bold text-xs rounded-full uppercase tracking-wider">Under Review</span>
+<div class="flex items-center gap-1 px-3 py-1 bg-tertiary/10 text-tertiary rounded-full">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">✦ AI Reviewed</span>
+</div>
+</div>
+</div>
+<!-- Stage Tracker -->
+<div class="mb-8">
+<div class="flex items-center justify-between mb-3">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Current Stage: Reviewing Portfolio</span>
+<span class="text-[10px] font-extrabold text-tertiary">94% MATCH SCORE</span>
+</div>
+<div class="flex gap-1.5 h-2">
+<div class="flex-1 bg-primary rounded-full"></div>
+<div class="flex-1 bg-primary rounded-full"></div>
+<div class="flex-1 bg-surface-container-high rounded-full"></div>
+<div class="flex-1 bg-surface-container-high rounded-full"></div>
+<div class="flex-1 bg-surface-container-high rounded-full"></div>
+</div>
+<div class="flex justify-between mt-3 px-1">
+<span class="text-[10px] font-bold text-primary">Applied</span>
+<span class="text-[10px] font-bold text-primary">Screened</span>
+<span class="text-[10px] font-medium text-outline">Shortlisted</span>
+<span class="text-[10px] font-medium text-outline">Interview</span>
+<span class="text-[10px] font-medium text-outline">Decision</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-6 border-t border-surface-container-high">
+<div class="flex -space-x-2">
+<img class="w-6 h-6 rounded-full border-2 border-surface-container-lowest" data-alt="professional headshot of a female hiring manager with glasses and a soft smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVqJCFRkEECidv5aJOXMbUq4722YrlrDMx2FBpvI-ctIcOc8jmw7C6i8LUDp6mJaT1lJcm-atTGKdutSiJykyvmbpYOguUIEq-Z91qJv4-FxMq_z34cUI6-W3ktSK8xnhbvMqQ38JDqad1KKLNQW9Ue-no1VyOTpmu6dfM1AAGY85sdN-D1zjPUhEFOM365q2uay_rM1KkA5esgiL9izSSZSKgWmSovhZpBjQ9Qosi_1y7rxXqfbIwnZjmou6PnLxsC74_E2hK0pU"/>
+<img class="w-6 h-6 rounded-full border-2 border-surface-container-lowest" data-alt="portrait of a male senior recruiter in a stylish blazer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVrushOX2oiDbAWK7O1p4SmthcsbLz0TvkTAvNt0JcGei_zkxTM6Up59AQ_TXnXjpUl9o7NexSneydqmzUihKCB1mcRUl1_Vwb1NpOSi1RtKRItvBptVIfgdWbHPiU2xYG92GxcHVrouTf7vAi16PsY-SWgLH-A_VBIkj8ybb869b7Jbzm7Ki3OAC-TgEN6TQF83BKgyBetzg5Ff4rchs4wSYwyZ0Y1uwIux7S63WefjdFzrUeu_KJoAkJ4J3C6CmI_oiVeK9lorE"/>
+<div class="w-6 h-6 rounded-full bg-surface-container-high border-2 border-surface-container-lowest flex items-center justify-center text-[8px] font-bold">+2</div>
+</div>
+<p class="text-[11px] text-on-surface-variant font-medium">Next step: Initial Screening Call</p>
+</div>
+</div>
+<!-- Application Card 2 -->
+<div class="group relative bg-surface-container-lowest p-8 rounded-[1.5rem] shadow-[0_8px_32px_rgba(16,53,136,0.04)] hover:shadow-[0_8px_32px_rgba(16,53,136,0.08)] transition-all duration-300 cursor-pointer border border-transparent hover:border-primary/5">
+<div class="flex justify-between items-start mb-8">
+<div class="flex gap-4">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center overflow-hidden">
+<img alt="Company Logo" class="w-10 h-10 object-contain" data-alt="modern corporate tech logo with abstract blue and violet lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYVVlw7vU3gcGeuKCgylXw_nHmwZj42sgg2QaDocDNv6IIg7Ct8lhF5jdFSVI6WlZnoooKk_4Zkbs7Q8kFnayRijPQdGICLUMZx0Wb2SoCy5o48lLaolaWrUrvxi6icg9KLuOUwrk0UFb3CWInwFRX31aKnEXZGlhNx6zPERb7iDWTyOlU8A3q-dlYQMSUKmYOBIrm35nOmiNYUXWZIKSfJAKgIO4WQaZX509lFeMJB-VU0jz28FAa27YhrL4RtNUxZFeFTmmjnBM"/>
+</div>
+<div>
+<h3 class="font-headline font-bold text-xl text-primary leading-tight">Lead UX Researcher</h3>
+<p class="text-on-surface-variant font-medium text-sm">QuantuMind • Applied Oct 08, 2023</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<span class="px-3 py-1 bg-green-100 text-green-700 font-bold text-xs rounded-full uppercase tracking-wider">Shortlisted</span>
+<div class="flex items-center gap-1 px-3 py-1 bg-tertiary/10 text-tertiary rounded-full">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">✦ AI Reviewed</span>
+</div>
+</div>
+</div>
+<!-- Stage Tracker -->
+<div class="mb-8">
+<div class="flex items-center justify-between mb-3">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Current Stage: Interview Scheduled</span>
+<span class="text-[10px] font-extrabold text-tertiary">88% MATCH SCORE</span>
+</div>
+<div class="flex gap-1.5 h-2">
+<div class="flex-1 bg-primary rounded-full"></div>
+<div class="flex-1 bg-primary rounded-full"></div>
+<div class="flex-1 bg-primary rounded-full"></div>
+<div class="flex-1 bg-surface-container-high rounded-full"></div>
+<div class="flex-1 bg-surface-container-high rounded-full"></div>
+</div>
+<div class="flex justify-between mt-3 px-1">
+<span class="text-[10px] font-bold text-primary">Applied</span>
+<span class="text-[10px] font-bold text-primary">Screened</span>
+<span class="text-[10px] font-bold text-primary">Shortlisted</span>
+<span class="text-[10px] font-medium text-outline">Interview</span>
+<span class="text-[10px] font-medium text-outline">Decision</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-6 border-t border-surface-container-high">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-green-600 text-sm">calendar_today</span>
+<p class="text-[11px] text-green-700 font-bold">Interview: Oct 24, 10:00 AM</p>
+</div>
+<button class="text-[11px] font-bold text-primary hover:underline">Add to Calendar</button>
+</div>
+</div>
+<!-- Application Card 3 -->
+<div class="group relative bg-surface-container-lowest p-8 rounded-[1.5rem] shadow-[0_8px_32px_rgba(16,53,136,0.04)] hover:shadow-[0_8px_32px_rgba(16,53,136,0.08)] transition-all duration-300 cursor-pointer border border-transparent hover:border-primary/5">
+<div class="flex justify-between items-start mb-8">
+<div class="flex gap-4">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center overflow-hidden">
+<img alt="Company Logo" class="w-10 h-10 object-contain" data-alt="clean typographic company logo with bold san-serif lettering and blue accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoR-Fx4ta4-7N1a6xplOuYNQdcaOVV__iYpkzDa6lpnLd8aRawuadToK0jSdOauuuEv_RTIPJ_hAymLchGGYiVPtVwnCuyi_Jul5ogkAE0MZmeCuCn8MbvKYIvxuf41QUXtSKU7QS6AiRcpcsYXpjZvxbEaCG2H5uCdCcFwJOwHoOQyZff7l5ZBur9r9-MVTI6_JIL-pK80vr_FA2aWui2wm0BoaOm9AX_VEbj4lYmMHqs5D9BKAin33sgCmO4ub84jUtVa6AEJmo"/>
+</div>
+<div>
+<h3 class="font-headline font-bold text-xl text-primary leading-tight">Visual Design Specialist</h3>
+<p class="text-on-surface-variant font-medium text-sm">CreativeCore • Applied Sep 29, 2023</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<span class="px-3 py-1 bg-red-100 text-red-700 font-bold text-xs rounded-full uppercase tracking-wider">Rejected</span>
+<div class="flex items-center gap-1 px-3 py-1 bg-tertiary/10 text-tertiary rounded-full">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">✦ AI Reviewed</span>
+</div>
+</div>
+</div>
+<!-- Stage Tracker -->
+<div class="mb-8 opacity-60">
+<div class="flex items-center justify-between mb-3">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Process Completed</span>
+<span class="text-[10px] font-extrabold text-outline">72% MATCH SCORE</span>
+</div>
+<div class="flex gap-1.5 h-2">
+<div class="flex-1 bg-outline rounded-full"></div>
+<div class="flex-1 bg-outline rounded-full"></div>
+<div class="flex-1 bg-outline rounded-full"></div>
+<div class="flex-1 bg-outline rounded-full"></div>
+<div class="flex-1 bg-red-500 rounded-full"></div>
+</div>
+<div class="flex justify-between mt-3 px-1">
+<span class="text-[10px] font-bold text-outline">Applied</span>
+<span class="text-[10px] font-bold text-outline">Screened</span>
+<span class="text-[10px] font-bold text-outline">Shortlisted</span>
+<span class="text-[10px] font-bold text-outline">Interview</span>
+<span class="text-[10px] font-bold text-red-600">Decision</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-6 border-t border-surface-container-high">
+<p class="text-[11px] text-on-surface-variant font-medium italic">Application cycle closed on Oct 05, 2023</p>
+<button class="text-[11px] font-bold text-primary hover:underline">View Feedback</button>
+</div>
+</div>
+<!-- Empty State Suggestion / AI Match -->
+<div class="bg-gradient-to-br from-primary/5 to-tertiary/5 border-2 border-dashed border-primary/20 p-8 rounded-[1.5rem] flex flex-col items-center justify-center text-center">
+<div class="w-16 h-16 rounded-full bg-white flex items-center justify-center shadow-sm mb-4">
+<span class="material-symbols-outlined text-primary text-3xl">add_circle</span>
+</div>
+<h3 class="font-headline font-bold text-xl text-primary mb-2">Find your next opportunity</h3>
+<p class="text-on-surface-variant text-sm mb-6 max-w-xs">We've found 4 new jobs that match your 94% profile strength.</p>
+<button class="px-6 py-2.5 bg-gradient-to-r from-primary to-primary-container text-white rounded-xl font-bold text-sm shadow-md hover:translate-y-[-2px] transition-all">Explore Job Board</button>
+</div>
+</div>
+</div>
+<!-- AI Insights SlideOver Drawer (Simulation Overlay for Visual Purpose) -->
+<div class="fixed inset-y-0 right-0 w-[500px] bg-white shadow-[-16px_0_48px_rgba(16,53,136,0.12)] z-[60] transform transition-transform duration-500 translate-x-full lg:translate-x-0 hidden">
+<!-- To show drawer content, it would be active in a real UI. Here we represent its structure -->
+<div class="h-full flex flex-col p-8 overflow-y-auto no-scrollbar">
+<div class="flex justify-between items-center mb-10">
+<h2 class="font-headline font-bold text-2xl text-primary tracking-tight">Application Insight</h2>
+<button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-outline hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="mb-10">
+<div class="p-6 rounded-3xl bg-surface-container-low border border-primary/5 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4">
+<div class="w-16 h-16 rounded-full border-4 border-tertiary/20 flex items-center justify-center relative">
+<div class="absolute inset-0 border-4 border-tertiary border-t-transparent rounded-full rotate-45"></div>
+<span class="font-headline font-extrabold text-tertiary text-xl">94</span>
+</div>
+</div>
+<p class="text-[10px] font-bold text-tertiary uppercase tracking-widest mb-1">AI MATCH SCORE</p>
+<h3 class="font-headline font-bold text-2xl text-primary mb-4">Highly Qualified</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4">Alex's portfolio demonstrates exceptional mastery of Design Systems and complex UX workflows, aligning perfectly with DesignFlow's tech stack.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-white text-primary text-[10px] font-bold rounded-full shadow-sm">FIGMA EXPERT</span>
+<span class="px-3 py-1 bg-white text-primary text-[10px] font-bold rounded-full shadow-sm">SAAS DESIGN</span>
+<span class="px-3 py-1 bg-white text-primary text-[10px] font-bold rounded-full shadow-sm">SYSTEMS THINKING</span>
+</div>
+</div>
+</div>
+<div>
+<h4 class="font-headline font-bold text-lg text-on-surface mb-6">Timeline</h4>
+<div class="space-y-8 relative">
+<div class="absolute left-3 top-2 bottom-2 w-0.5 bg-surface-container-high"></div>
+<div class="relative flex gap-6">
+<div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center z-10 shrink-0">
+<span class="material-symbols-outlined text-[14px] text-white" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Application Received</p>
+<p class="text-xs text-on-surface-variant">Oct 12, 2023 • 09:42 AM</p>
+</div>
+</div>
+<div class="relative flex gap-6">
+<div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center z-10 shrink-0">
+<span class="material-symbols-outlined text-[14px] text-white" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">AI Screening Completed</p>
+<p class="text-xs text-on-surface-variant">Oct 12, 2023 • 09:45 AM</p>
+<div class="mt-3 p-4 bg-tertiary/5 rounded-2xl border border-tertiary/10">
+<p class="text-xs text-on-surface-variant italic leading-relaxed">"Candidate matches 9/10 core requirements. Recommended for immediate human review."</p>
+</div>
+</div>
+</div>
+<div class="relative flex gap-6">
+<div class="w-6 h-6 rounded-full bg-surface-container-lowest border-2 border-primary flex items-center justify-center z-10 shrink-0 shadow-sm">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Reviewing Portfolio</p>
+<p class="text-xs text-on-surface-variant">Ongoing • Updated 2 hours ago</p>
+<p class="text-xs text-secondary font-semibold mt-1">Reviewer: Sarah Chen (Senior Design Lead)</p>
+</div>
+</div>
+<div class="relative flex gap-6 opacity-40">
+<div class="w-6 h-6 rounded-full bg-surface-container-high z-10 shrink-0"></div>
+<div>
+<p class="text-sm font-bold text-on-surface">Interview Scheduled</p>
+<p class="text-xs text-on-surface-variant italic">Pending Review...</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-auto pt-10 grid grid-cols-2 gap-4">
+<button class="py-3 px-4 ghost-border rounded-xl font-bold text-primary text-sm hover:bg-surface-container transition-all">Send Message</button>
+<button class="py-3 px-4 bg-primary text-white rounded-xl font-bold text-sm shadow-lg hover:shadow-primary/20 transition-all">Withdraw</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Decorative Elements -->
+<div class="fixed bottom-0 right-0 w-96 h-96 bg-primary/5 rounded-full blur-[120px] pointer-events-none -z-10"></div>
+<div class="fixed top-0 right-0 w-64 h-64 bg-tertiary/5 rounded-full blur-[100px] pointer-events-none -z-10"></div>
+</body></html>

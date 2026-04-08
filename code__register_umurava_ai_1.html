@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Register | Umurava AI Talent Screener</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&amp;family=Epilogue:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#718ffe",
+                        "surface-container-low": "#f2f4f8",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "secondary-fixed": "#dce1ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "secondary": "#3556c2",
+                        "outline-variant": "#c4c6d3",
+                        "primary": "#103588",
+                        "surface-dim": "#d8dade",
+                        "on-secondary-fixed-variant": "#143ca9",
+                        "on-secondary-fixed": "#001551",
+                        "surface-variant": "#e0e3e6",
+                        "tertiary-fixed-dim": "#d0bcff",
+                        "tertiary": "#4800ad",
+                        "background": "#f7f9fd",
+                        "primary-fixed": "#dbe1ff",
+                        "inverse-surface": "#2d3134",
+                        "surface-tint": "#3d5aad",
+                        "on-secondary-container": "#00257c",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-background": "#181c1f",
+                        "primary-container": "#2f4da0",
+                        "secondary-fixed-dim": "#b7c4ff",
+                        "on-primary-container": "#b3c4ff",
+                        "on-surface": "#181c1f",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#eceef2",
+                        "surface": "#f7f9fd",
+                        "on-tertiary-fixed": "#23005c",
+                        "tertiary-container": "#612aca",
+                        "inverse-on-surface": "#eff1f5",
+                        "on-tertiary-container": "#d0bbff",
+                        "on-primary-fixed-variant": "#214194",
+                        "surface-container-highest": "#e0e3e6",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#e9ddff",
+                        "outline": "#747683",
+                        "on-tertiary-fixed-variant": "#5516be",
+                        "on-surface-variant": "#444651",
+                        "on-primary-fixed": "#00174c",
+                        "surface-bright": "#f7f9fd",
+                        "inverse-primary": "#b4c5ff",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#e6e8ec"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Epilogue"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .syne-heading { font-family: 'Syne', sans-serif; }
+        .bg-mesh-pattern {
+            background-color: #103588;
+            background-image: radial-gradient(at 0% 0%, #2f4da0 0, transparent 50%), 
+                              radial-gradient(at 50% 0%, #4800ad 0, transparent 50%), 
+                              radial-gradient(at 100% 0%, #103588 0, transparent 50%);
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex overflow-hidden">
+<!-- Left Panel: Branding & Creative Canvas -->
+<section class="hidden lg:flex lg:w-1/2 bg-mesh-pattern relative items-center justify-center p-12 overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<svg height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="40" id="dots" patternunits="userSpaceOnUse" width="40" x="0" y="0">
+<circle cx="2" cy="2" fill="#ffffff" r="1.5"></circle>
+</pattern>
+</defs>
+<rect fill="url(#dots)" height="100%" width="100%"></rect>
+</svg>
+</div>
+<div class="relative z-10 max-w-lg space-y-8">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">insights</span>
+</div>
+<h1 class="syne-heading text-white text-3xl font-bold tracking-tight">Umurava AI</h1>
+</div>
+<div class="space-y-4">
+<h2 class="syne-heading text-5xl font-extrabold text-white leading-tight -tracking-[0.02em]">
+                    Unlock the Future of <br/>
+<span class="text-tertiary-fixed">Talent Screening.</span>
+</h2>
+<p class="text-white/80 text-lg font-headline leading-relaxed">
+                    Join hundreds of high-growth companies using AI to identify, verify, and hire top-tier talent in record time.
+                </p>
+</div>
+<div class="pt-8">
+<div class="bg-white/10 backdrop-blur-md p-6 rounded-xl border border-white/10">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-tertiary-fixed">auto_awesome</span>
+<span class="text-white text-sm font-semibold uppercase tracking-widest">AI MATCH PREVIEW</span>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-center bg-white/5 p-4 rounded-lg">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest">
+<img alt="Candidate profile" class="w-full h-full object-cover rounded-full" data-alt="professional portrait of a confident man in his 30s with short hair and a warm smile wearing a navy blazer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSProoS49hYgWOgSczT__vQ1JZKGFgEqnurqk5l3cqay1HUlCOG_G2y2FFRhko-6LJPJYcixOG2y2DnoX8EAeKPSXxntzmNINAiY812FcMbm-8h68czly2aHn5aBMwZum0vuWS65qfWsCrULat_jyHCk1RznXNM72outdlUxy9iPnrwJa2HVwm5jAJ83Jis3gw6Jz-i5E3IvROxQb73wxa9gZio6kGlC0ojFgelPKZ29Y1ouRNlhk4W0ahfOR63d3UBUnH_u0dVvo"/>
+</div>
+<div>
+<p class="text-white font-bold text-sm">Marcus K.</p>
+<p class="text-white/60 text-xs">Senior Cloud Architect</p>
+</div>
+</div>
+<div class="bg-tertiary px-3 py-1 rounded-full">
+<span class="text-white text-xs font-bold">98% Match</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Right Panel: Multi-Step Registration Form -->
+<main class="w-full lg:w-1/2 h-screen flex flex-col bg-white overflow-y-auto no-scrollbar">
+<!-- Sticky Header with Logo for Mobile -->
+<header class="lg:hidden p-6 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">insights</span>
+<span class="syne-heading text-primary font-bold text-xl">Umurava AI</span>
+</div>
+<a class="text-primary font-semibold text-sm" href="/login">Sign In</a>
+</header>
+<div class="flex-grow flex flex-col items-center justify-center p-6 md:p-12 lg:p-24">
+<div class="w-full max-w-md">
+<!-- Progress Indicator -->
+<div class="flex items-center justify-center gap-4 mb-10">
+<div class="flex items-center gap-2">
+<div class="w-10 h-1.5 rounded-full bg-[#2F4DA0]"></div>
+<div class="w-10 h-1.5 rounded-full bg-surface-container"></div>
+</div>
+<span class="text-xs font-bold text-outline uppercase tracking-widest">Step 1 of 2</span>
+</div>
+<div class="mb-10 text-center lg:text-left">
+<h2 class="syne-heading text-3xl font-extrabold text-on-surface mb-2">Create your account</h2>
+<p class="text-on-surface-variant font-headline">Let's start with your professional details.</p>
+</div>
+<!-- Registration Form: Step 1 (Visible) -->
+<form class="space-y-6">
+<div class="grid grid-cols-1 gap-6">
+<div class="space-y-1.5">
+<label class="text-xs font-bold text-outline uppercase tracking-wider px-1" for="full_name">Full Name</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">person</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-high border-none rounded-xl focus:ring-2 focus:ring-primary/20 text-on-surface placeholder:text-outline/50 font-medium transition-all" id="full_name" placeholder="John Doe" type="text"/>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="text-xs font-bold text-outline uppercase tracking-wider px-1" for="work_email">Work Email</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">mail</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-high border-none rounded-xl focus:ring-2 focus:ring-primary/20 text-on-surface placeholder:text-outline/50 font-medium transition-all" id="work_email" placeholder="john@company.com" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="space-y-1.5">
+<label class="text-xs font-bold text-outline uppercase tracking-wider px-1" for="password">Password</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">lock</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-high border-none rounded-xl focus:ring-2 focus:ring-primary/20 text-on-surface placeholder:text-outline/50 font-medium transition-all" id="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="text-xs font-bold text-outline uppercase tracking-wider px-1" for="confirm_password">Confirm Password</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">lock_reset</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-high border-none rounded-xl focus:ring-2 focus:ring-primary/20 text-on-surface placeholder:text-outline/50 font-medium transition-all" id="confirm_password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-4">
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-white py-4 rounded-xl font-bold syne-heading flex items-center justify-center gap-2 hover:opacity-90 transform active:scale-95 transition-all shadow-lg shadow-primary/10" type="button">
+                            Continue
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="flex flex-col items-center gap-4 pt-6 border-t border-surface-container">
+<p class="text-on-surface-variant text-sm font-medium">Already have an account?</p>
+<a class="text-primary font-bold syne-heading flex items-center gap-1 group hover:gap-2 transition-all" href="/login">
+                            Sign In to your workspace
+                            <span class="material-symbols-outlined text-sm">login</span>
+</a>
+</div>
+</form>
+<!-- Hidden Step 2 Mockup (For UI Architecture context) -->
+<div class="hidden mt-12 pt-12 border-t border-dashed border-outline-variant opacity-30">
+<p class="text-center text-xs font-bold text-outline">PREVIEW OF STEP 2</p>
+<div class="grid grid-cols-1 gap-4 mt-4">
+<div class="h-12 bg-surface-container rounded-lg"></div>
+<div class="grid grid-cols-2 gap-4">
+<div class="h-12 bg-surface-container rounded-lg"></div>
+<div class="h-12 bg-surface-container rounded-lg"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="p-8 mt-auto flex flex-col md:flex-row items-center justify-between text-[10px] text-outline uppercase tracking-[0.2em] font-bold">
+<p>© 2024 UMURAVA AI. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-6 mt-4 md:mt-0">
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+</div>
+</footer>
+</main>
+</body></html>

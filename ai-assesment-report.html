@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Candidate Profile &amp; AI Report - Umurava AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&amp;family=DM_Sans:wght@400;500;700&amp;family=Epilogue:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline-variant": "#c4c6d3",
+            "on-primary-container": "#b3c4ff",
+            "surface-container-high": "#e6e8ec",
+            "on-secondary-fixed": "#001551",
+            "on-primary-fixed-variant": "#214194",
+            "primary-fixed-dim": "#b4c5ff",
+            "inverse-on-surface": "#eff1f5",
+            "tertiary-fixed": "#e9ddff",
+            "surface-bright": "#f7f9fd",
+            "primary-fixed": "#dbe1ff",
+            "error": "#ba1a1a",
+            "surface-dim": "#d8dade",
+            "surface-container-highest": "#e0e3e6",
+            "secondary-fixed": "#dce1ff",
+            "secondary": "#3556c2",
+            "on-secondary-fixed-variant": "#143ca9",
+            "on-primary-fixed": "#00174c",
+            "on-tertiary": "#ffffff",
+            "on-tertiary-fixed": "#23005c",
+            "primary": "#103588",
+            "inverse-primary": "#b4c5ff",
+            "on-primary": "#ffffff",
+            "tertiary-fixed-dim": "#d0bcff",
+            "on-secondary-container": "#00257c",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-container": "#d0bbff",
+            "on-background": "#181c1f",
+            "surface-container-low": "#f2f4f8",
+            "on-surface": "#181c1f",
+            "secondary-container": "#718ffe",
+            "outline": "#747683",
+            "surface-container": "#eceef2",
+            "tertiary": "#4800ad",
+            "secondary-fixed-dim": "#b7c4ff",
+            "background": "#f7f9fd",
+            "primary-container": "#2f4da0",
+            "inverse-surface": "#2d3134",
+            "surface-tint": "#3d5aad",
+            "error-container": "#ffdad6",
+            "surface": "#f7f9fd",
+            "on-secondary": "#ffffff",
+            "on-tertiary-fixed-variant": "#5516be",
+            "on-error": "#ffffff",
+            "on-surface-variant": "#444651",
+            "on-error-container": "#93000a",
+            "tertiary-container": "#612aca",
+            "surface-variant": "#e0e3e6"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "headline": ["Syne", "sans-serif"],
+            "body": ["DM_Sans", "sans-serif"],
+            "label": ["Manrope", "sans-serif"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .active-nav-border {
+      position: relative;
+    }
+    .active-nav-border::after {
+      content: '';
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background-color: #103588;
+    }
+    body {
+      font-family: 'DM_Sans', sans-serif;
+      background-color: #f7f9fd;
+      color: #181c1f;
+    }
+    h1, h2, h3, .syne {
+      font-family: 'Syne', sans-serif;
+    }
+    .glass-pill {
+      background: rgba(139, 92, 246, 0.1);
+      backdrop-filter: blur(4px);
+      border: 1px solid rgba(139, 92, 246, 0.2);
+    }
+    .assessment-progress-circle {
+      transform: rotate(-90deg);
+    }
+  </style>
+</head>
+<body class="min-h-screen">
+<!-- SideNavBar -->
+<aside class="h-screen w-[260px] fixed left-0 top-0 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col p-6 space-y-2 z-50">
+<div class="mb-10 px-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-white font-bold text-xl syne">U</div>
+<div>
+<h2 class="font-['Syne'] text-lg font-black text-blue-900 dark:text-white leading-none">Umurava AI</h2>
+<p class="text-[10px] uppercase tracking-widest text-slate-400 mt-1">Talent Platform</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="text-slate-500 dark:text-slate-400 py-3 px-4 flex items-center gap-3 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-all duration-300 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['DM_Sans'] text-sm tracking-wide">Dashboard</span>
+</a>
+<a class="bg-blue-50 dark:bg-slate-800 text-primary dark:text-blue-400 shadow-sm rounded-xl py-3 px-4 flex items-center gap-3 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-['DM_Sans'] text-sm tracking-wide">Talent Pool</span>
+</a>
+<a class="text-slate-500 dark:text-slate-400 py-3 px-4 flex items-center gap-3 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-all duration-300 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="video_chat">video_chat</span>
+<span class="font-['DM_Sans'] text-sm tracking-wide">Interviews</span>
+</a>
+<a class="text-slate-500 dark:text-slate-400 py-3 px-4 flex items-center gap-3 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-all duration-300 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="query_stats">query_stats</span>
+<span class="font-['DM_Sans'] text-sm tracking-wide">Analytics</span>
+</a>
+<a class="text-slate-500 dark:text-slate-400 py-3 px-4 flex items-center gap-3 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-all duration-300 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-['DM_Sans'] text-sm tracking-wide">Settings</span>
+</a>
+</nav>
+<div class="pt-6 mt-auto space-y-1 border-t border-slate-100 dark:border-slate-800">
+<a class="text-slate-400 py-3 px-4 flex items-center gap-3 hover:text-slate-600 transition-all" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="help">help</span>
+<span class="font-['DM_Sans'] text-sm tracking-wide">Help Center</span>
+</a>
+<a class="text-slate-400 py-3 px-4 flex items-center gap-3 hover:text-slate-600 transition-all" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="logout">logout</span>
+<span class="font-['DM_Sans'] text-sm tracking-wide">Logout</span>
+</a>
+</div>
+</aside>
+<!-- TopNavBar -->
+<header class="fixed top-0 right-0 left-[260px] h-16 bg-white border-b border-slate-100 z-40 flex items-center justify-between px-8">
+<div class="flex items-center gap-8">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-lg" data-icon="search">search</span>
+<input class="pl-10 pr-4 py-2 bg-slate-50 border-none rounded-lg text-sm w-64 focus:ring-1 focus:ring-primary focus:outline-none transition-all" placeholder="Search candidates..." type="text"/>
+</div>
+<nav class="hidden lg:flex items-center gap-6 h-full">
+<a class="text-primary font-bold border-b-2 border-primary h-full flex items-center px-1 font-['DM_Sans'] text-sm" href="#">Candidates</a>
+<a class="text-slate-500 hover:text-primary transition-colors font-['DM_Sans'] text-sm" href="#">Interviews</a>
+<a class="text-slate-500 hover:text-primary transition-colors font-['DM_Sans'] text-sm" href="#">Reports</a>
+<a class="text-slate-500 hover:text-primary transition-colors font-['DM_Sans'] text-sm" href="#">Calendar</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-white px-5 py-2 rounded-lg text-sm font-bold hover:opacity-90 transition-all active:scale-95 duration-200">Schedule Interview</button>
+<div class="flex items-center gap-2 text-slate-400 border-l border-slate-100 pl-4 ml-2">
+<button class="p-2 hover:bg-slate-50 rounded-lg transition-all"><span class="material-symbols-outlined" data-icon="notifications">notifications</span></button>
+<button class="p-2 hover:bg-slate-50 rounded-lg transition-all"><span class="material-symbols-outlined" data-icon="settings">settings</span></button>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border border-slate-100">
+<img alt="Recruiter Profile" data-alt="Close-up portrait of a professional recruiter in a bright modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzwoP-K6kDx9oq_WfKZqM_KecbfN-dEwRcMZMlplC41-yX5dKXdG7pOpHlCyzxm3_I2VgQ_4Xp_d8GJsxZ7caSXO9YmJo6OsV3V5eBlqL57oyTTKAy84gC8s1gKs_AfzI51Yi34p1A26v3llMmoSXj2n5sde4xUyAKSzNilxdp7sdAllnDcZkEhpj2Xgsz7WJxvwiM30Zify1ESjMfZE1vPGu5-qTWs-JJLwaHgL_GnE6eUrhmbcI2FjpzPlGwKtPpTyx1SZEFZpI"/>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="ml-[260px] pt-24 px-12 pb-12 bg-[#f7f9fd]">
+<!-- Candidate Header Section -->
+<section class="flex items-start justify-between mb-10">
+<div class="flex items-center gap-8">
+<div class="w-32 h-32 rounded-3xl bg-primary flex items-center justify-center text-white text-5xl font-bold syne shadow-xl">
+          SC
+        </div>
+<div>
+<div class="flex items-center gap-4 mb-2">
+<h1 class="text-5xl font-extrabold tracking-tighter text-on-surface syne">Sarah Chen</h1>
+<span class="px-4 py-1 rounded-full bg-blue-50 text-primary text-[10px] font-black tracking-widest uppercase">SHORLISTED</span>
+</div>
+<div class="flex items-center gap-6 text-slate-400 text-sm font-medium">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base" data-icon="share">share</span>
+<span>LinkedIn Source</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base" data-icon="calendar_today">calendar_today</span>
+<span>Applied Oct 12, 2023</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base" data-icon="location_on">location_on</span>
+<span>San Francisco, CA</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-green-500"></div>
+<span class="text-sm font-bold text-slate-700">Active Pipeline</span>
+</div>
+<p class="text-xs text-slate-400">Next step: Initial Screening Call</p>
+</div>
+</section>
+<!-- Content Tabs -->
+<div class="flex items-center gap-10 border-b border-slate-200 mb-10">
+<button class="pb-4 text-slate-400 font-bold text-sm tracking-tight hover:text-primary transition-all">Profile</button>
+<button class="pb-4 text-primary font-bold text-sm tracking-tight border-b-2 border-primary">AI Report</button>
+<button class="pb-4 text-slate-400 font-bold text-sm tracking-tight hover:text-primary transition-all">Interview History</button>
+</div>
+<!-- 2-Column Layout (60/40) -->
+<div class="grid grid-cols-12 gap-10 items-start">
+<!-- Left Column (60) -->
+<div class="col-span-12 lg:col-span-8 space-y-10">
+<!-- AI Summary Card -->
+<div class="bg-white rounded-3xl p-10 shadow-sm border border-slate-100">
+<div class="flex items-center justify-between mb-10">
+<h2 class="text-2xl font-bold tracking-tight syne">AI Assessment Report</h2>
+<div class="bg-tertiary-fixed/30 px-4 py-2 rounded-full flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-sm" data-icon="auto_awesome" data-weight="fill">auto_awesome</span>
+<span class="text-tertiary font-black text-[10px] uppercase tracking-widest">AI Confidence: High</span>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-center gap-12 mb-12">
+<div class="relative w-40 h-40 flex items-center justify-center">
+<svg class="w-full h-full assessment-progress-circle">
+<circle class="text-slate-50" cx="80" cy="80" fill="transparent" r="70" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-primary" cx="80" cy="80" fill="transparent" r="70" stroke="currentColor" stroke-dasharray="440" stroke-dashoffset="26.4" stroke-linecap="round" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-4xl font-black syne text-on-surface">94%</span>
+<span class="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Match</span>
+</div>
+</div>
+<div class="flex-1 w-full space-y-6">
+<div>
+<div class="flex justify-between text-[10px] font-black mb-2 uppercase tracking-widest text-slate-400">
+<span>Skills Match</span>
+<span class="text-slate-900">98%</span>
+</div>
+<div class="h-2 w-full bg-slate-50 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[98%] rounded-full"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-[10px] font-black mb-2 uppercase tracking-widest text-slate-400">
+<span>Experience Match</span>
+<span class="text-slate-900">91%</span>
+</div>
+<div class="h-2 w-full bg-slate-50 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[91%] rounded-full"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-[10px] font-black mb-2 uppercase tracking-widest text-slate-400">
+<span>Cultural Fit</span>
+<span class="text-slate-900">88%</span>
+</div>
+<div class="h-2 w-full bg-slate-50 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[88%] rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- AI Reasoning Section -->
+<div class="border-l-4 border-primary bg-slate-50/50 p-8 rounded-r-2xl mb-10">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="psychology">psychology</span>
+<h3 class="font-bold text-lg syne">AI Reasoning</h3>
+</div>
+<p class="text-slate-600 leading-relaxed font-medium italic">
+              "Sarah demonstrates exceptional alignment with the Senior UX Designer role. Her 8+ years of experience at top-tier tech firms (Airbnb, Meta) combined with a Master’s in HCI provides a rare mix of deep theoretical knowledge and high-scale practical application. She has a proven track record of leading design systems which aligns perfectly with our upcoming infrastructure overhaul."
+            </p>
+</div>
+<!-- Strengths & Gaps -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-4">
+<h4 class="text-[10px] font-black uppercase tracking-widest text-slate-400">Strengths</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 text-sm font-bold text-slate-700">
+<span class="material-symbols-outlined text-green-500 text-lg" data-icon="check_circle">check_circle</span>
+                  High-scale Design System Expertise
+                </li>
+<li class="flex items-start gap-3 text-sm font-bold text-slate-700">
+<span class="material-symbols-outlined text-green-500 text-lg" data-icon="check_circle">check_circle</span>
+                  Mastery of Figma &amp; Prototyping
+                </li>
+<li class="flex items-start gap-3 text-sm font-bold text-slate-700">
+<span class="material-symbols-outlined text-green-500 text-lg" data-icon="check_circle">check_circle</span>
+                  Strong Leadership and Mentorship
+                </li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-[10px] font-black uppercase tracking-widest text-slate-400">Potential Gaps</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 text-sm font-bold text-slate-700">
+<span class="material-symbols-outlined text-amber-500 text-lg" data-icon="warning">warning</span>
+                  Limited B2B Enterprise Experience
+                </li>
+<li class="flex items-start gap-3 text-sm font-bold text-slate-700">
+<span class="material-symbols-outlined text-amber-500 text-lg" data-icon="warning">warning</span>
+                  React skills are intermediate
+                </li>
+</ul>
+</div>
+</div>
+<div class="mt-12 flex items-center justify-between pt-8 border-t border-slate-100">
+<div class="flex items-center gap-4">
+<span class="text-xs font-black uppercase tracking-widest text-slate-400">Verdict:</span>
+<span class="bg-green-50 text-green-600 px-4 py-1.5 rounded-full text-[10px] font-black uppercase tracking-widest">Highly Recommended</span>
+</div>
+<button class="text-primary text-[10px] font-black uppercase tracking-widest hover:underline flex items-center gap-1.5">
+              Download Full PDF <span class="material-symbols-outlined text-sm" data-icon="download">download</span>
+</button>
+</div>
+</div>
+<!-- Professional Background -->
+<div class="space-y-10">
+<h2 class="text-2xl font-bold tracking-tight syne">Professional Profile</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+<div class="space-y-6">
+<h3 class="text-[10px] font-black uppercase tracking-widest text-slate-400">Core Skills</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 bg-white border border-slate-100 rounded-xl text-sm font-bold text-slate-700">UX Design</span>
+<span class="px-4 py-2 bg-white border border-slate-100 rounded-xl text-sm font-bold text-slate-700">Figma</span>
+<span class="px-4 py-2 bg-white border border-slate-100 rounded-xl text-sm font-bold text-slate-700">React</span>
+<span class="px-4 py-2 bg-white border border-slate-100 rounded-xl text-sm font-bold text-slate-700">Prototyping</span>
+<span class="px-4 py-2 bg-white border border-slate-100 rounded-xl text-sm font-bold text-slate-700">User Research</span>
+<span class="px-4 py-2 bg-white border border-slate-100 rounded-xl text-sm font-bold text-slate-700">Interaction Design</span>
+</div>
+</div>
+<div class="space-y-6">
+<h3 class="text-[10px] font-black uppercase tracking-widest text-slate-400">Education</h3>
+<div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm flex items-start gap-4">
+<div class="w-10 h-10 rounded-xl bg-slate-50 flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Master of Science in HCI</h4>
+<p class="text-sm text-slate-500">Carnegie Mellon University • 2015</p>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<h3 class="text-[10px] font-black uppercase tracking-widest text-slate-400">Experience Timeline</h3>
+<div class="space-y-4">
+<div class="group relative flex gap-6 p-8 bg-white border border-slate-100 rounded-3xl transition-all hover:shadow-md">
+<div class="flex flex-col items-center">
+<div class="w-12 h-12 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center overflow-hidden">
+<img alt="Airbnb Logo" data-alt="Modern geometric tech logo for a design firm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeBkxBowYefwe6OzVmC5ayoLO0X3Q_QsPUrMdcdBIoRsgZrDlOQgNAARPA2KW2OsgHE4Bb3Dkuv7kcwoVSipqCFrf3goHYYmx5xBjZg81EPlwW6U9nOT-5q86jgirgRUUht8gMwIAHO2-5gC4A711Xm_hRUNn1ar4qcWtCD7dvauHq753DIPZaTBq_h4fw9bi2Fgu_wKAbDCoP8CTLjrhzJTc7TL0r44fNngzw2bcqwIw4T50IZL_tDFD8N3cW2CcsuNVmHjM1q2Y"/>
+</div>
+<div class="w-px flex-1 bg-slate-100 my-4"></div>
+</div>
+<div class="pb-2">
+<h4 class="text-xl font-bold text-on-surface syne">Senior Product Designer</h4>
+<p class="text-primary font-black text-sm mb-4">Airbnb • 2019 — Present</p>
+<p class="text-sm text-slate-500 leading-relaxed max-w-xl">Led the redesign of the host dashboard, increasing retention by 14%. Defined and maintained core components of the "Cereal" design system used by 40+ product teams.</p>
+</div>
+</div>
+<div class="group relative flex gap-6 p-8 bg-white border border-slate-100 rounded-3xl transition-all hover:shadow-md">
+<div class="flex flex-col items-center">
+<div class="w-12 h-12 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center overflow-hidden">
+<img alt="Meta Logo" data-alt="Corporate minimalist logo for a major tech social company" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0QhLZMA7bIRiLAxlnwqZyFHBUFPWEDMfc2mUv8VeMmrg9mUZO4DAuTUhy_BcvzUHBV1X0MdA0cnH7exDhqO1jOhwKLDcEgzQrIl_B6eeA7vdsSUeG24eRwxUEJCdaEtXeQ15Ie1EcMC7kxVohaFcIV1KOunHtVaXCA2XsK5ZAdFyRfjrUMIlPHlaL0l125izknlveSbKHEaKFVYYyo3ZMLuptkL3vCHeLv6GPf-YF-vP1B5R8ijnaDyJ6PwKO5hZD92pvRjCIWkc"/>
+</div>
+</div>
+<div class="pb-2">
+<h4 class="text-xl font-bold text-on-surface syne">Product Designer</h4>
+<p class="text-primary font-black text-sm mb-4">Meta (Facebook) • 2015 — 2019</p>
+<p class="text-sm text-slate-500 leading-relaxed max-w-xl">Shipped features for Facebook Groups mobile experience. Collaborated with engineering to bridge the gap between design specs and implementation in React Native.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column (40) -->
+<div class="col-span-12 lg:col-span-4 space-y-8 sticky top-24">
+<!-- Status Card -->
+<div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-sm">
+<h3 class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-8">Candidate Pipeline</h3>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 rounded-full bg-green-500 flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-sm font-black" data-icon="check">check</span>
+</div>
+<span class="text-sm font-bold text-on-surface">Applied</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 rounded-full bg-green-500 flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-sm font-black" data-icon="check">check</span>
+</div>
+<span class="text-sm font-bold text-on-surface">AI Screened</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white font-black text-xs">3</div>
+<span class="text-sm font-black text-primary">Shortlisted</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 rounded-full border-2 border-slate-100 flex items-center justify-center text-slate-300 font-black text-xs">4</div>
+<span class="text-sm font-bold text-slate-400">Interviewing</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 rounded-full border-2 border-slate-100 flex items-center justify-center text-slate-300 font-black text-xs">5</div>
+<span class="text-sm font-bold text-slate-400">Decision</span>
+</div>
+</div>
+</div>
+<!-- Action Card -->
+<div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-sm space-y-6">
+<div class="space-y-3">
+<button class="w-full bg-primary text-white py-4 rounded-xl font-bold syne flex items-center justify-center gap-2 hover:opacity-90 transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="event">event</span>
+            Schedule Interview
+          </button>
+<button class="w-full border border-error text-error py-4 rounded-xl font-bold syne flex items-center justify-center gap-2 hover:bg-error/5 transition-all">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+            Reject Candidate
+          </button>
+</div>
+<div class="pt-4 space-y-3">
+<label class="text-[10px] font-black uppercase tracking-widest text-slate-400">Quick Notes</label>
+<textarea class="w-full min-h-[140px] bg-slate-50 rounded-2xl p-4 text-sm focus:ring-1 focus:ring-primary focus:outline-none transition-all border-none placeholder:text-slate-400" placeholder="Type a note here..."></textarea>
+</div>
+<div class="flex justify-between items-center pt-2">
+<div class="flex -space-x-3">
+<img alt="Team member" class="w-9 h-9 rounded-full border-2 border-white" data-alt="Portrait of a smiling male professional" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAui76uoKzZ9r2Y0KigC8HG9Hwps8fS1-Ulzla5pKawrrRzGLw8b_ShtxeJJrohoflLwx9vvgoyY47IdgI0vAHXTTmcZQQ5RgM2_Wd9QUw2_I7Gr2mWL-z3K7jG561_NcEouo20SkPkZimFAydM0mnpG0TBzc-3v2S8GZ6Sar-MFiKHmgtbgbc81cAV4uAvLetfR6KveSZMpPWJYj78s16yHVfRefzXB74TPqn2KDsBS8qzL9NoQSU_rr5kGNE8lYIsBNLnlsiPskI"/>
+<img alt="Team member" class="w-9 h-9 rounded-full border-2 border-white" data-alt="Portrait of a smiling female professional" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgh7IZ5DjhVJjIG5gQIhuX6Of8Ahd5paRQK-F5xTOyFwS5bPLTuCaFVCaXMeeZnrmeBc9v0uQY_7WMdNnH8UpTnwdzUsov8Sx1AhMPTm_JVY9PWyuAciXo0KnmskIQm7ke4afF3EC_vNhPKZk8Ynsk-z8PNpRHYoi8XBtd29b1jPJWU9nEWkwp32rR_xvPBJ6pbFcgJ9qildnu7VSjbAu5LvQuhloXEECe9rr6DNaPamnBBnOtsSIYr0NnPLVcd7G3ij54jSOPaGo"/>
+<div class="w-9 h-9 rounded-full bg-slate-50 border-2 border-white flex items-center justify-center text-[10px] font-black text-slate-400">+2</div>
+</div>
+<button class="text-[10px] font-black text-primary uppercase tracking-widest hover:underline">Share Profile</button>
+</div>
+</div>
+<!-- Links Card -->
+<div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-sm space-y-6">
+<h3 class="text-[10px] font-black uppercase tracking-widest text-slate-400">External Profiles</h3>
+<div class="flex flex-col gap-3">
+<a class="flex items-center justify-between p-4 bg-slate-50 rounded-2xl hover:bg-slate-100 transition-all group" href="#">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center">
+<span class="material-symbols-outlined text-base" data-icon="link">link</span>
+</div>
+<span class="text-sm font-bold text-slate-700">LinkedIn Profile</span>
+</div>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-primary transition-all text-sm" data-icon="open_in_new">open_in_new</span>
+</a>
+<a class="flex items-center justify-between p-4 bg-slate-50 rounded-2xl hover:bg-slate-100 transition-all group" href="#">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-slate-200 text-slate-600 flex items-center justify-center">
+<span class="material-symbols-outlined text-base" data-icon="person">person</span>
+</div>
+<span class="text-sm font-bold text-slate-700">Design Portfolio</span>
+</div>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-primary transition-all text-sm" data-icon="open_in_new">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Decorative Pattern -->
+<div class="fixed inset-0 pointer-events-none opacity-[0.03] z-[-1]">
+<svg height="100%" width="100%">
+<pattern height="40" id="pattern-circles" patternunits="userSpaceOnUse" width="40" x="0" y="0">
+<circle cx="20" cy="20" fill="#103588" r="1.5"></circle>
+</pattern>
+<rect fill="url(#pattern-circles)" height="100%" width="100%"></rect>
+</svg>
+</div>
+</body></html>

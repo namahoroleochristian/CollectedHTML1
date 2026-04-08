@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dashboard - Umurava AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&amp;family=Epilogue:wght@300;400;500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#718ffe",
+                        "surface-container-low": "#f2f4f8",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "secondary-fixed": "#dce1ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "secondary": "#3556c2",
+                        "outline-variant": "#c4c6d3",
+                        "primary": "#103588",
+                        "surface-dim": "#d8dade",
+                        "on-secondary-fixed-variant": "#143ca9",
+                        "on-secondary-fixed": "#001551",
+                        "surface-variant": "#e0e3e6",
+                        "tertiary-fixed-dim": "#d0bcff",
+                        "tertiary": "#4800ad",
+                        "background": "#f7f9fd",
+                        "primary-fixed": "#dbe1ff",
+                        "inverse-surface": "#2d3134",
+                        "surface-tint": "#3d5aad",
+                        "on-secondary-container": "#00257c",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-background": "#181c1f",
+                        "primary-container": "#2f4da0",
+                        "secondary-fixed-dim": "#b7c4ff",
+                        "on-primary-container": "#b3c4ff",
+                        "on-surface": "#181c1f",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#eceef2",
+                        "surface": "#f7f9fd",
+                        "on-tertiary-fixed": "#23005c",
+                        "tertiary-container": "#612aca",
+                        "inverse-on-surface": "#eff1f5",
+                        "on-tertiary-container": "#d0bbff",
+                        "on-primary-fixed-variant": "#214194",
+                        "surface-container-highest": "#e0e3e6",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#e9ddff",
+                        "outline": "#747683",
+                        "on-tertiary-fixed-variant": "#5516be",
+                        "on-surface-variant": "#444651",
+                        "on-primary-fixed": "#00174c",
+                        "surface-bright": "#f7f9fd",
+                        "inverse-primary": "#b4c5ff",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#e6e8ec"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Syne"],
+                        "body": ["DM Sans"],
+                        "label": ["DM Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background-color: #f7f9fd;
+            color: #181c1f;
+        }
+        .font-syne { font-family: 'Syne', sans-serif; }
+        .font-epilogue { font-family: 'Epilogue', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- SideNavBar (260px) -->
+<aside class="w-[260px] h-screen fixed left-0 top-0 bg-slate-50/80 backdrop-blur-xl flex flex-col p-6 space-y-8 z-50 border-r-0">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-[#103588] rounded-lg flex items-center justify-center">
+<img alt="Umurava Logo" class="w-8 h-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDnDP96E1CdmsEP8uawCsgkaoKAfsIto0JXhuCrFsU96N_K7QXknMATb2hC7zQx_ty-Muy7PpNe9gvsitPtAGG78hDU0OlwbAIIr4lVTerS_bSShgT6B_Y8oxn-OfTgPiL4jSTya1tBU1zR-AHJd2GIzK7Tco7ivIu289eqeq8-1PHGTaQesajtfjEHtiJPcBNAMryz1OyGcyJCp9acupSY-TalyHYFyk6zM8iBtSHxBoTXW8b-YpSAoATxNzq5j5o754wvVw2OjU"/>
+</div>
+<div>
+<h1 class="text-xl font-bold font-syne text-[#103588] leading-tight">Umurava AI</h1>
+<p class="text-[10px] font-epilogue uppercase tracking-tight text-slate-500 font-semibold">Talent Screener</p>
+</div>
+</div>
+<nav class="flex-1 flex flex-col space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-[#103588] font-semibold bg-white/50 rounded-lg transition-all scale-95 active:scale-90 duration-200" href="./code__dashboard_umurava_ai_1.html">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-epilogue text-sm tracking-tight">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all"  href="./code__jobs_list.html">
+    
+    <span class="material-symbols-outlined" data-icon="work">work</span>
+    
+        <span class="font-epilogue text-sm tracking-tight">Jobs</span>
+    
+</a>
+<!-- <a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="font-epilogue text-sm tracking-tight">Talent Pool</span>
+</a> -->
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="./code__interview_list.html">
+<span class="material-symbols-outlined" data-icon="video_chat">video_chat</span>
+<span class="font-epilogue text-sm tracking-tight">Interviews</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="./code__reports_analytics_umurava_ai_2.html">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-epilogue text-sm tracking-tight">Reports</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 hover:text-primary hover:bg-slate-50 transition-colors group" href="./code__screening_results_umurava_ai_1.html">
+<span class="material-symbols-outlined">psychology</span>
+<span class="font-headline tracking-tight">Screening Results</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="./code__settings_umurava_ai_1.html">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-epilogue text-sm tracking-tight">Settings</span>
+</a>
+</nav>
+<div class="pt-6 mt-auto border-t border-slate-200/50 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-epilogue text-sm tracking-tight">Support</span>
+</a>
+<div class="flex items-center gap-3 px-4 py-4 mt-2">
+<img alt="Recruiter Avatar" class="w-10 h-10 rounded-full object-cover border-2 border-white shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVt_4X9ngiCMfIWCkl5P5N_tpkYFt7SUzOPK5VujhP0tshyOJOo0nArrm2vnUIqOiqlFgRAg2Pm0r5YVfnhc4DJYwqOlUrtd-i0iiAjdkvAuAdiRCg6Jc0C2bFh6suC7hwlrJL4chU8shREImFSNBoHHztRxAuDQY-VlHFOVWfFcuZRFE-Z1xE3IdzUMdSJath4MKQDHdWd_zXYJ_p-k7YvvTz1SQMt9w-HHbPxP4mjAIN5k6Q5zYIzGnN7EAmiUh1snFizqmE3Ek"/>
+<div class="flex flex-col">
+<span class="text-sm font-bold font-epilogue tracking-tight truncate">Marcus Chen</span>
+<span class="text-[10px] text-slate-400 font-medium">Head of Recruitment</span>
+</div>
+<a href="./code__login_umurava_ai_1.html">
+
+    <button class="ml-auto text-slate-400 hover:text-error transition-colors">
+        
+        <span class="material-symbols-outlined" data-icon="logout">logout</span>
+    </button>
+</a>
+</div>
+</div>
+</aside>
+<!-- TopNavBar -->
+<header class="h-16 fixed top-0 right-0 left-[260px] bg-white/70 backdrop-blur-md z-40 flex items-center justify-between px-8 shadow-sm shadow-[#103588]/5">
+<div class="flex items-center gap-4 flex-1 max-w-xl">
+<div class="relative w-full group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-lg">search</span>
+<input class="w-full h-10 pl-10 pr-4 bg-surface-container-high border-0 rounded-lg text-sm focus:ring-2 focus:ring-[#4800AD]/20 placeholder:text-slate-400 transition-all font-['Epilogue']" placeholder="Search candidates, jobs, or screenings..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center text-slate-500 hover:text-[#4800AD] transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="px-4 py-2 bg-white border border-outline-variant/30 rounded-lg flex items-center gap-2 text-sm font-semibold text-[#103588] hover:text-[#4800AD] transition-colors font-['Epilogue']">
+<span class="material-symbols-outlined text-[18px]" data-icon="history_edu">history_edu</span>
+                AI Insights
+            </button>
+<a class="px-5 py-2.5 bg-gradient-to-br from-[#103588] to-primary-container text-white rounded-lg text-sm font-bold font-epilogue shadow-lg shadow-[#103588]/20 hover:scale-[1.02] active:scale-95 transition-all" href="./create_job.html">
+                Create New Job
+            </a>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="ml-[260px] pt-16 min-h-screen p-8">
+<!-- Welcome Section -->
+<section class="mb-10">
+<h2 class="text-3xl font-bold font-syne text-on-background tracking-tight mb-2">Morning, Marcus.</h2>
+<p class="text-on-surface-variant font-['DM Sans'] text-sm">Here's how your talent pipeline is looking today.</p>
+</section>
+<!-- Stat Cards: Row 1 -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 mb-10">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl transition-all hover:bg-surface-bright hover:shadow-[0_8px_32px_rgba(16,53,136,0.06)] group">
+<div class="flex justify-between items-start mb-4">
+<div class="w-12 h-12 rounded-lg bg-primary/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="work">work</span>
+</div>
+<span class="px-2 py-1 bg-green-100 text-green-700 text-[10px] font-bold rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">trending_up</span> +12%
+                    </span>
+</div>
+<h3 class="text-3xl font-bold font-syne mb-1">24</h3>
+<p class="text-slate-500 font-['DM Sans'] text-xs uppercase tracking-wider font-semibold">Active Jobs</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl transition-all hover:bg-surface-bright hover:shadow-[0_8px_32px_rgba(16,53,136,0.06)] group">
+<div class="flex justify-between items-start mb-4">
+<div class="w-12 h-12 rounded-lg bg-primary/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+</div>
+<span class="px-2 py-1 bg-green-100 text-green-700 text-[10px] font-bold rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">trending_up</span> +5.2%
+                    </span>
+</div>
+<h3 class="text-3xl font-bold font-syne mb-1">1,482</h3>
+<p class="text-slate-500 font-['DM Sans'] text-xs uppercase tracking-wider font-semibold">Total Applicants</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl transition-all hover:bg-surface-bright hover:shadow-[0_8px_32px_rgba(16,53,136,0.06)] group">
+<div class="flex justify-between items-start mb-4">
+<div class="w-12 h-12 rounded-lg bg-tertiary/5 flex items-center justify-center text-tertiary group-hover:bg-tertiary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="psychology">psychology</span>
+</div>
+<span class="px-2 py-1 bg-blue-100 text-blue-700 text-[10px] font-bold rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">equalizer</span> Stable
+                    </span>
+</div>
+<h3 class="text-3xl font-bold font-syne mb-1">856</h3>
+<p class="text-slate-500 font-['DM Sans'] text-xs uppercase tracking-wider font-semibold">Screenings Run</p>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl transition-all hover:bg-surface-bright hover:shadow-[0_8px_32px_rgba(16,53,136,0.06)] group">
+<div class="flex justify-between items-start mb-4">
+<div class="w-12 h-12 rounded-lg bg-primary/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+</div>
+<span class="px-2 py-1 bg-red-100 text-red-700 text-[10px] font-bold rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">trending_down</span> -2%
+                    </span>
+</div>
+<h3 class="text-3xl font-bold font-syne mb-1">18</h3>
+<p class="text-slate-500 font-['DM Sans'] text-xs uppercase tracking-wider font-semibold">Interviews Slotted</p>
+</div>
+</div>
+<!-- Row 2: Recent Screenings & Quick Actions -->
+<div class="flex flex-col xl:flex-row gap-8 mb-10">
+<!-- Recent Screenings Table (60%) -->
+<div class="flex-1 xl:w-3/5 bg-surface-container-lowest rounded-2xl p-8 overflow-hidden">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-bold font-syne">Recent Screenings</h3>
+<button class="text-primary font-bold text-xs uppercase tracking-wider hover:underline underline-offset-4 font-['DM Sans']">View All</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-outline-variant/10">
+<th class="pb-4 font-syne text-xs uppercase tracking-wider text-slate-400">Job Title</th>
+<th class="pb-4 font-syne text-xs uppercase tracking-wider text-slate-400">Date</th>
+<th class="pb-4 font-syne text-xs uppercase tracking-wider text-slate-400">Applicants</th>
+<th class="pb-4 font-syne text-xs uppercase tracking-wider text-slate-400">Top Score</th>
+<th class="pb-4 font-syne text-xs uppercase tracking-wider text-slate-400">Status</th>
+</tr>
+</thead>
+<tbody class="text-sm font-['DM Sans']">
+<tr class="group hover:bg-surface-container-low transition-colors">
+<td class="py-4 font-bold text-on-surface">Senior Product Designer</td>
+<td class="py-4 text-slate-500">Oct 12, 2023</td>
+<td class="py-4">124</td>
+<td class="py-4">
+<span class="px-3 py-1 bg-tertiary/10 text-tertiary rounded-full font-bold text-[11px] glass-pill">98% Match</span>
+</td>
+<td class="py-4">
+<span class="flex items-center gap-1.5 text-green-600 font-bold text-xs">
+<span class="w-2 h-2 rounded-full bg-green-500"></span> Completed
+                                    </span>
+</td>
+</tr>
+<tr class="group hover:bg-surface-container-low transition-colors">
+<td class="py-4 font-bold text-on-surface">Backend Engineer (Node.js)</td>
+<td class="py-4 text-slate-500">Oct 11, 2023</td>
+<td class="py-4">86</td>
+<td class="py-4">
+<span class="px-3 py-1 bg-tertiary/10 text-tertiary rounded-full font-bold text-[11px] glass-pill">94% Match</span>
+</td>
+<td class="py-4">
+<span class="flex items-center gap-1.5 text-blue-600 font-bold text-xs animate-pulse">
+<span class="w-2 h-2 rounded-full bg-blue-500"></span> In Progress
+                                    </span>
+</td>
+</tr>
+<tr class="group hover:bg-surface-container-low transition-colors">
+<td class="py-4 font-bold text-on-surface">Marketing Strategist</td>
+<td class="py-4 text-slate-500">Oct 10, 2023</td>
+<td class="py-4">215</td>
+<td class="py-4">
+<span class="px-3 py-1 bg-tertiary/10 text-tertiary rounded-full font-bold text-[11px] glass-pill">89% Match</span>
+</td>
+<td class="py-4">
+<span class="flex items-center gap-1.5 text-green-600 font-bold text-xs">
+<span class="w-2 h-2 rounded-full bg-green-500"></span> Completed
+                                    </span>
+</td>
+</tr>
+<tr class="group hover:bg-surface-container-low transition-colors">
+<td class="py-4 font-bold text-on-surface">QA Automation Lead</td>
+<td class="py-4 text-slate-500">Oct 09, 2023</td>
+<td class="py-4">42</td>
+<td class="py-4">
+<span class="px-3 py-1 bg-tertiary/10 text-tertiary rounded-full font-bold text-[11px] glass-pill">91% Match</span>
+</td>
+<td class="py-4">
+<span class="flex items-center gap-1.5 text-green-600 font-bold text-xs">
+<span class="w-2 h-2 rounded-full bg-green-500"></span> Completed
+                                    </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Quick Actions (40%) -->
+<div class="xl:w-2/5 flex flex-col gap-6">
+<div class="bg-surface-container-lowest rounded-2xl p-8 flex-1">
+<h3 class="text-xl font-bold font-syne mb-6">Quick Actions</h3>
+<div class="space-y-4">
+<button class="w-full group flex items-center gap-4 p-4 rounded-xl bg-surface-container-low hover:bg-primary transition-all">
+<div class="w-10 h-10 rounded-lg bg-white flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined" data-icon="post_add">post_add</span>
+</div>
+<div class="text-left font-['DM Sans']">
+<p class="font-bold text-sm text-on-surface group-hover:text-white transition-colors">Post New Job</p>
+<p class="text-[11px] text-slate-500 group-hover:text-primary-fixed-dim transition-colors">Create a custom role for screening</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-slate-300 group-hover:text-white transition-colors">chevron_right</span>
+</button>
+<button class="w-full group flex items-center gap-4 p-4 rounded-xl bg-surface-container-low hover:bg-tertiary transition-all">
+<div class="w-10 h-10 rounded-lg bg-white flex items-center justify-center text-tertiary shadow-sm">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div class="text-left font-['DM Sans']">
+<p class="font-bold text-sm text-on-surface group-hover:text-white transition-colors">Run AI Screening</p>
+<p class="text-[11px] text-slate-500 group-hover:text-tertiary-fixed-dim transition-colors">Batch analyze existing applicants</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-slate-300 group-hover:text-white transition-colors">chevron_right</span>
+</button>
+<button class="w-full group flex items-center gap-4 p-4 rounded-xl bg-surface-container-low hover:bg-primary-container transition-all">
+<div class="w-10 h-10 rounded-lg bg-white flex items-center justify-center text-primary-container shadow-sm">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+</div>
+<div class="text-left font-['DM Sans']">
+<p class="font-bold text-sm text-on-surface group-hover:text-white transition-colors">Schedule Interview</p>
+<p class="text-[11px] text-slate-500 group-hover:text-blue-100 transition-colors">Sync calendars with top candidates</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-slate-300 group-hover:text-white transition-colors">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Row 3: Upcoming Interviews -->
+<section class="mb-8">
+<div class="flex items-center justify-between mb-6 px-2">
+<h3 class="text-xl font-bold font-syne">Upcoming Interviews</h3>
+<div class="flex gap-2">
+<button class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-slate-400 hover:text-primary shadow-sm"><span class="material-symbols-outlined">arrow_back</span></button>
+<button class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-slate-400 hover:text-primary shadow-sm"><span class="material-symbols-outlined">arrow_forward</span></button>
+</div>
+</div>
+<div class="flex gap-6 overflow-x-auto no-scrollbar pb-6 px-2">
+<!-- Interview Card 1 -->
+<div class="min-w-[320px] bg-white p-6 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all border border-outline-variant/5">
+<div class="flex items-center gap-4 mb-6">
+<img alt="Candidate Avatar" class="w-14 h-14 rounded-xl object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNgCVYiwuma3bwgf218BaSg3LLXeozjWJvD3Yh0fZPWfjWzOSN2-OXdVMVYk6dmShC0hyQBFOvvO59podMO1bVLV4QEw8pElStovySopgY0qqyvTC166vCBV52uJdckiaf0Tjnj18B5MGo063LWFs1RZ0RzGneNL4ZHfnaEplVCLNm4sY-2xlG2gmkKrbD6sqHalMcJdpkSbLd4ZEjzvr7Ov03MVn-j5RnX5Au3dPEevX7bWinDsJZYnpbfjZsnWcVnYHbVL8_93g"/>
+<div>
+<h4 class="font-bold font-syne text-lg">Alex Rivera</h4>
+<p class="text-xs text-slate-500 font-['DM Sans']">Senior Backend Dev</p>
+</div>
+<div class="ml-auto w-10 h-10 rounded-full bg-tertiary/10 flex items-center justify-center">
+<span class="text-tertiary font-bold text-xs font-['DM Sans']">96%</span>
+</div>
+</div>
+<div class="flex items-center gap-3 text-slate-600 mb-6 bg-surface-container-low p-3 rounded-lg">
+<span class="material-symbols-outlined text-lg">schedule</span>
+<span class="text-sm font-semibold font-['DM Sans']">Today, 2:00 PM</span>
+<span class="w-1 h-1 rounded-full bg-slate-300"></span>
+<span class="text-xs font-medium font-['DM Sans']">45 mins</span>
+</div>
+<button class="w-full py-3 bg-primary text-white font-bold rounded-xl text-sm hover:bg-primary-container transition-all font-['DM Sans']">Join Call</button>
+</div>
+<!-- Interview Card 2 -->
+<div class="min-w-[320px] bg-white p-6 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all border border-outline-variant/5">
+<div class="flex items-center gap-4 mb-6">
+<img alt="Candidate Avatar" class="w-14 h-14 rounded-xl object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdXyKYMnBc2SBlrGi6nwJxgt2nWj7qZmhQiUdc-Ac6MiUpQzRkC4qBe_VBR2wb8qFeOSheRoM2JS5f3kTuJGvhzX5NEKtCy-R7OvtnhtFaSKizxBYPhhUzIzcVJ1ilu5XLpV5dL8DaVPPWpsC1yh361ycUH0cea9tPzmRL_WTt9Uk14DAvpXCdsF0rIHNLoN1arb-5G-qtFVaCbro1kxflsnUIosHUbuwQTMZBUXOMpn_XzmzOy3zZH-oibrYLRs_j-WfKr67exLE"/>
+<div>
+<h4 class="font-bold font-syne text-lg">Sarah Jenkins</h4>
+<p class="text-xs text-slate-500 font-['DM Sans']">UX Architect</p>
+</div>
+<div class="ml-auto w-10 h-10 rounded-full bg-tertiary/10 flex items-center justify-center">
+<span class="text-tertiary font-bold text-xs font-['DM Sans']">91%</span>
+</div>
+</div>
+<div class="flex items-center gap-3 text-slate-600 mb-6 bg-surface-container-low p-3 rounded-lg">
+<span class="material-symbols-outlined text-lg">schedule</span>
+<span class="text-sm font-semibold font-['DM Sans']">Today, 4:30 PM</span>
+<span class="w-1 h-1 rounded-full bg-slate-300"></span>
+<span class="text-xs font-medium font-['DM Sans']">30 mins</span>
+</div>
+<button class="w-full py-3 bg-primary/10 text-primary font-bold rounded-xl text-sm hover:bg-primary hover:text-white transition-all font-['DM Sans']">Join Call</button>
+</div>
+<!-- Interview Card 3 -->
+<div class="min-w-[320px] bg-white p-6 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all border border-outline-variant/5">
+<div class="flex items-center gap-4 mb-6">
+<img alt="Candidate Avatar" class="w-14 h-14 rounded-xl object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAD_8pI_EvnqTnZHqHqHLOHx4YoBIbnYtrNDNxcrIX4RV8zsULK5kDS4PhvaFROV6YJgWvgOQgOmmFBj4uYNqsC3_wJ97jx5qeoCR8HyvnBLohVBfJ9e5PIshKckbhnktKcIPZjnOYZqYpKEaoVPDPIavlg60Yky5IIxxCiS7D07J0wZGTtXQ9Bu7N-DNU63PCVbZG5t5ZXAuJbXXlGft-vhRvTXjZzrYwqQ5LqoKyPWAc3VVI7NIgfoRbbYyhKeYDDA-juhHo4u18"/>
+<div>
+<h4 class="font-bold font-syne text-lg">David Kalu</h4>
+<p class="text-xs text-slate-500 font-['DM Sans']">Data Scientist</p>
+</div>
+<div class="ml-auto w-10 h-10 rounded-full bg-tertiary/10 flex items-center justify-center">
+<span class="text-tertiary font-bold text-xs font-['DM Sans']">88%</span>
+</div>
+</div>
+<div class="flex items-center gap-3 text-slate-600 mb-6 bg-surface-container-low p-3 rounded-lg">
+<span class="material-symbols-outlined text-lg">schedule</span>
+<span class="text-sm font-semibold font-['DM Sans']">Tomorrow, 10 AM</span>
+<span class="w-1 h-1 rounded-full bg-slate-300"></span>
+<span class="text-xs font-medium font-['DM Sans']">60 mins</span>
+</div>
+<button class="w-full py-3 bg-primary/10 text-primary font-bold rounded-xl text-sm hover:bg-primary hover:text-white transition-all font-['DM Sans']">Prepare</button>
+</div>
+<!-- Interview Card 4 -->
+<div class="min-w-[320px] bg-white p-6 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all border border-outline-variant/5">
+<div class="flex items-center gap-4 mb-6">
+<img alt="Candidate Avatar" class="w-14 h-14 rounded-xl object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR7RHQ1hj_9W5IHImm81tzoii3zbSs0_BXWwsnBcWYYB7dvu_LY6CZm-a0iPk9cuvqmM_f6OZ3B6DzimLav3rzbdiUeiPfHdeR0d9uGjWCaN7pVOy_UnQSjE2Ab2xmUgvxjtkOvgOY-ciyZwTLm89356SHm4fGKa76Q0KtSOozIjDKOzKEysirKGVAEcvSDBHeZ5u7wNzUwcaMegvIXN20jNprGuqh6Dkb2Lss2p9goE-VXsWNJOUUpV2-On7f2GfRwAX7C95WYUo"/>
+<div>
+<h4 class="font-bold font-syne text-lg">Elisa Thorne</h4>
+<p class="text-xs text-slate-500 font-['DM Sans']">DevOps Lead</p>
+</div>
+<div class="ml-auto w-10 h-10 rounded-full bg-tertiary/10 flex items-center justify-center">
+<span class="text-tertiary font-bold text-xs font-['DM Sans']">93%</span>
+</div>
+</div>
+<div class="flex items-center gap-3 text-slate-600 mb-6 bg-surface-container-low p-3 rounded-lg">
+<span class="material-symbols-outlined text-lg">schedule</span>
+<span class="text-sm font-semibold font-['DM Sans']">Oct 16, 11 AM</span>
+<span class="w-1 h-1 rounded-full bg-slate-300"></span>
+<span class="text-xs font-medium font-['DM Sans']">45 mins</span>
+</div>
+<button class="w-full py-3 bg-primary/10 text-primary font-bold rounded-xl text-sm hover:bg-primary hover:text-white transition-all font-['DM Sans']">Prepare</button>
+</div>
+</div>
+</section>
+</main>
+</body></html>

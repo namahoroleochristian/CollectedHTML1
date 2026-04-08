@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Browse Jobs | Umurava AI</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#e6e8ec",
+                    "outline-variant": "#c4c6d3",
+                    "tertiary-fixed-dim": "#d0bcff",
+                    "secondary-fixed-dim": "#b7c4ff",
+                    "surface-bright": "#f7f9fd",
+                    "on-tertiary-fixed-variant": "#5516be",
+                    "on-primary-container": "#b3c4ff",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#612aca",
+                    "on-error": "#ffffff",
+                    "outline": "#747683",
+                    "primary-fixed": "#dbe1ff",
+                    "tertiary-fixed": "#e9ddff",
+                    "primary-fixed-dim": "#b4c5ff",
+                    "surface-container-highest": "#e0e3e6",
+                    "on-secondary-fixed-variant": "#143ca9",
+                    "surface-container-lowest": "#ffffff",
+                    "background": "#f7f9fd",
+                    "on-tertiary-fixed": "#23005c",
+                    "on-secondary": "#ffffff",
+                    "primary": "#103588",
+                    "on-primary-fixed": "#00174c",
+                    "surface-container": "#eceef2",
+                    "on-background": "#181c1f",
+                    "surface-tint": "#3d5aad",
+                    "surface": "#f7f9fd",
+                    "on-primary-fixed-variant": "#214194",
+                    "on-surface-variant": "#444651",
+                    "inverse-on-surface": "#eff1f5",
+                    "surface-dim": "#d8dade",
+                    "inverse-surface": "#2d3134",
+                    "tertiary": "#4800ad",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#d0bbff",
+                    "surface-container-low": "#f2f4f8",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed": "#dce1ff",
+                    "on-secondary-fixed": "#001551",
+                    "surface-variant": "#e0e3e6",
+                    "primary-container": "#2f4da0",
+                    "on-secondary-container": "#00257c",
+                    "on-surface": "#181c1f",
+                    "secondary": "#3556c2",
+                    "secondary-container": "#718ffe",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#b4c5ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Epilogue", "sans-serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"],
+                    "syne": ["Syne", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        .font-syne { font-family: 'Syne', sans-serif; }
+        .font-epilogue { font-family: 'Epilogue', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-40 h-16 bg-[#f7f9fd]/80 dark:bg-[#181c1f]/80 backdrop-blur-md shadow-[0_8px_32px_rgba(16,53,136,0.06)] flex items-center">
+<div class="flex justify-between items-center px-8 w-full max-w-[1440px] mx-auto">
+<div class="flex items-center gap-8">
+<span class="font-['Syne'] font-bold text-xl tracking-tighter text-[#103588] dark:text-white">Umurava AI</span>
+<div class="hidden md:flex items-center bg-surface-container-high px-4 py-2 rounded-full w-80">
+<span class="material-symbols-outlined text-outline mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full font-epilogue" placeholder="Search roles or companies..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center gap-2 text-sm font-['Epilogue'] tracking-tight text-[#103588] font-bold border-b-2 border-[#103588] h-16 leading-[4rem]">
+                    Browse Jobs
+                </div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-[#4800ad] transition-colors active:scale-95 duration-150">notifications</button>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-[#4800ad] transition-colors active:scale-95 duration-150">help_outline</button>
+<div class="flex items-center gap-3 ml-2 pl-4 border-l border-outline-variant/30">
+<span class="text-sm font-['Epilogue'] tracking-tight text-[#181c1f]">Welcome back, Alex</span>
+<div class="w-8 h-8 rounded-full overflow-hidden bg-primary-container">
+<img alt="User Profile Avatar" class="w-full h-full object-cover" data-alt="close-up portrait of a professional young man with a warm smile, corporate profile style, clean background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhkXREd_-ICRzEVVp6VLqUiqNhpu_PdwA4uvewA8RkbrbjUUxZpbvcGagoMke3ZctQxuz4AHtv6UUASfC632v2dDpb4nsehHzFf3VoSpmQGrT4q-p_GY3cgZJNFJVFgb9BN2IUIJsV4QAy0LHtUOwo3Yzav0b-dwanew6BvxY9CNCUHU92WUTvjHny3gCzAj6PRoFh9j5Bhhsbtuw4iZSFRmq6sprzuO-6OLIVD5VOFrjdOyHUqSuiDeZsDZfnt6QtcUywDdskWDk"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-full w-[260px] z-50 bg-[#f2f4f8] dark:bg-[#121417] backdrop-blur-xl flex flex-col py-8 px-4 h-full gap-y-6">
+<div class="flex flex-col gap-1 px-2">
+<h1 class="font-['Syne'] font-extrabold text-[#103588] dark:text-white tracking-tight text-xl">Umurava AI</h1>
+<p class="font-['Epilogue'] font-medium text-[0.8rem] text-slate-500">Talent Portal</p>
+</div>
+<nav class="flex-1 space-y-2 no-border">
+<a class="flex items-center gap-3 px-4 py-3 bg-[#ffffff] dark:bg-[#1f2428] text-[#103588] dark:text-white rounded-lg shadow-sm font-semibold hover:translate-x-1 duration-200" href="./code__jobseeker_dashboard.html">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-['Epilogue'] font-medium text-[0.875rem]">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 opacity-80 hover:bg-[#ffffff]/50 dark:hover:bg-slate-800 hover:opacity-100 transition-all duration-300 hover:translate-x-1" href="./code__my_profile_umurava_ai.html">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-['Epilogue'] font-medium text-[0.875rem]">Profile</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 opacity-80 hover:bg-[#ffffff]/50 dark:hover:bg-slate-800 hover:opacity-100 transition-all duration-300 hover:translate-x-1" href="./bwoser-jobs.html">
+<span class="material-symbols-outlined">search</span>
+<span class="font-['Epilogue'] font-medium text-[0.875rem]">Browse Jobs</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 opacity-80 hover:bg-[#ffffff]/50 dark:hover:bg-slate-800 hover:opacity-100 transition-all duration-300 hover:translate-x-1" href="./code__my_applications_umurava_ai.html">
+<span class="material-symbols-outlined">assignment</span>
+<span class="font-['Epilogue'] font-medium text-[0.875rem]">My Applications</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 opacity-80 hover:bg-[#ffffff]/50 dark:hover:bg-slate-800 hover:opacity-100 transition-all duration-300 hover:translate-x-1" href="./code__my_interviews_umurava_ai.html">
+<span class="material-symbols-outlined">event_note</span>
+<span class="font-['Epilogue'] font-medium text-[0.875rem]">Interviews</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 opacity-80 hover:bg-[#ffffff]/50 dark:hover:bg-slate-800 hover:opacity-100 transition-all duration-300 hover:translate-x-1" href="./code__my_profile_umurava_ai.html">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-['Epilogue'] font-medium text-[0.875rem]">Settings</span>
+</a>
+</nav>
+<div class="mt-auto px-2">
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-white py-3 rounded-xl font-semibold shadow-lg hover:shadow-primary/20 transition-all active:scale-95">
+                Get AI Matched
+            </button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="lg:ml-[260px] pt-16 min-h-screen">
+<div class="max-w-[1440px] mx-auto px-8 py-10 flex flex-col lg:flex-row gap-8">
+<!-- Left Filter Panel -->
+<aside class="w-full lg:w-[300px] flex-shrink-0">
+<div class="sticky top-24 space-y-8">
+<div class="bg-surface-container-low rounded-2xl p-6">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-syne text-lg font-bold text-primary">Filters</h3>
+<button class="text-xs font-epilogue text-primary font-bold hover:underline">Clear all</button>
+</div>
+<!-- Job Type -->
+<div class="mb-8">
+<p class="font-epilogue text-xs font-bold text-on-surface-variant uppercase tracking-widest mb-4">Job Type</p>
+<div class="space-y-3">
+<label class="flex items-center gap-3 group cursor-pointer">
+<input checked="" class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary/20 transition-all" type="checkbox"/>
+<span class="text-sm font-body text-on-surface group-hover:text-primary transition-colors">Full-time</span>
+</label>
+<label class="flex items-center gap-3 group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary/20 transition-all" type="checkbox"/>
+<span class="text-sm font-body text-on-surface group-hover:text-primary transition-colors">Contract</span>
+</label>
+<label class="flex items-center gap-3 group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary/20 transition-all" type="checkbox"/>
+<span class="text-sm font-body text-on-surface group-hover:text-primary transition-colors">Remote</span>
+</label>
+</div>
+</div>
+<!-- Experience Level -->
+<div class="mb-8">
+<p class="font-epilogue text-xs font-bold text-on-surface-variant uppercase tracking-widest mb-4">Experience Level</p>
+<div class="space-y-3">
+<label class="flex items-center gap-3 group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary/20 transition-all" type="checkbox"/>
+<span class="text-sm font-body text-on-surface group-hover:text-primary transition-colors">Entry Level</span>
+</label>
+<label class="flex items-center gap-3 group cursor-pointer">
+<input checked="" class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary/20 transition-all" type="checkbox"/>
+<span class="text-sm font-body text-on-surface group-hover:text-primary transition-colors">Mid-Senior</span>
+</label>
+<label class="flex items-center gap-3 group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary/20 transition-all" type="checkbox"/>
+<span class="text-sm font-body text-on-surface group-hover:text-primary transition-colors">Director/Lead</span>
+</label>
+</div>
+</div>
+<!-- Salary Slider -->
+<div class="mb-8">
+<div class="flex justify-between items-center mb-4">
+<p class="font-epilogue text-xs font-bold text-on-surface-variant uppercase tracking-widest">Salary Range</p>
+<span class="text-xs font-bold text-primary">$80k - $150k</span>
+</div>
+<input class="w-full h-1.5 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-primary" type="range"/>
+</div>
+<!-- Department -->
+<div>
+<p class="font-epilogue text-xs font-bold text-on-surface-variant uppercase tracking-widest mb-4">Department</p>
+<select class="w-full bg-surface-container-high border-none rounded-xl text-sm font-body focus:ring-2 focus:ring-primary/20">
+<option>Engineering</option>
+<option>Design</option>
+<option>Marketing</option>
+<option>Sales</option>
+</select>
+</div>
+</div>
+</div>
+</aside>
+<!-- Right Results Panel -->
+<section class="flex-1">
+<!-- Top Toolbar -->
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
+<div>
+<h2 class="font-syne text-2xl font-extrabold text-primary">Browse Jobs</h2>
+<p class="text-on-surface-variant text-sm mt-1">Showing 24 jobs · Sorted by: <span class="text-primary font-bold cursor-pointer">Best Match</span> <span class="material-symbols-outlined text-sm">expand_more</span></p>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 rounded-lg bg-surface-container-high text-primary"><span class="material-symbols-outlined">grid_view</span></button>
+<button class="p-2 rounded-lg bg-primary text-white"><span class="material-symbols-outlined">view_list</span></button>
+</div>
+</div>
+<!-- Job List -->
+<div class="space-y-6">
+<!-- Job Card 1 -->
+<div class="bg-surface-container-lowest rounded-[1.5rem] p-8 hover:bg-surface-bright transition-all duration-300 shadow-[0_8px_32px_rgba(16,53,136,0.04)] group">
+<div class="flex flex-col md:flex-row justify-between items-start gap-6">
+<div class="flex gap-6 flex-1">
+<div class="w-16 h-16 rounded-2xl bg-surface-container-low flex items-center justify-center flex-shrink-0">
+<img alt="Company" class="w-10 h-10 object-contain" data-alt="clean minimalist technology company logo on white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpTo5_Qt4rPAT9u420Z3gsVzF7zQClCCDJVgJ3yOzdkWjrSA3Er3_JV1qJRc1VRew41ChxHET4dbKvqj0YVoOm8QXAv4--91c37K2tIl-0hh_zjod4dcyrpkOoaMjDRMbd06uzvKPRKRDgrL_-Rh7hkYJA3H6_r6jzoktQmasKauULP0abRrBwauHXSio-fU0jWSs7LS_E-KfyzwKQzdsxKCWKl9fsikpT90JeT0av8aqmcRsfoLWZbnU3ZGri5kiGl5EPqlB7Ajo"/>
+</div>
+<div class="flex-1">
+<div class="flex flex-wrap items-center gap-3 mb-2">
+<h3 class="font-syne text-xl font-bold text-primary group-hover:text-tertiary transition-colors">Senior Product Designer</h3>
+<span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">87% Match</span>
+</div>
+<p class="text-on-surface font-epilogue font-medium mb-4 flex items-center gap-2">
+<span>Google</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-on-surface-variant">Mountain View, CA</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-on-surface-variant">Posted 2 days ago</span>
+</p>
+<p class="text-sm text-on-surface-variant font-body leading-relaxed max-w-2xl mb-6">
+                                        We are looking for a visionary designer to lead our AI integration team. You will be responsible for crafting intelligent interfaces that bridge the gap between complex algorithms and human intuition.
+                                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-xs font-bold">Figma</span>
+<span class="px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-xs font-bold">Design Systems</span>
+<span class="px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-xs font-bold">Prototyping</span>
+<span class="px-4 py-1.5 rounded-full bg-surface-container-high/50 text-outline text-xs font-bold">+4 more</span>
+</div>
+</div>
+</div>
+<div class="flex md:flex-col gap-3 w-full md:w-auto">
+<a href="job-detail.html">
+    <button class="flex-1 md:w-40 py-3 rounded-xl border border-primary text-primary font-epilogue font-bold text-sm hover:bg-primary/5 transition-all active:scale-95">View Details</button>
+  </a><button class="flex-1 md:w-40 py-3 rounded-xl bg-gradient-to-r from-primary to-primary-container text-white font-epilogue font-bold text-sm shadow-md hover:shadow-lg transition-all active:scale-95">Quick Apply</button>
+</div>
+</div>
+</div>
+<!-- Job Card 2 -->
+<div class="bg-surface-container-lowest rounded-[1.5rem] p-8 hover:bg-surface-bright transition-all duration-300 shadow-[0_8px_32px_rgba(16,53,136,0.04)] group">
+<div class="flex flex-col md:flex-row justify-between items-start gap-6">
+<div class="flex gap-6 flex-1">
+<div class="w-16 h-16 rounded-2xl bg-surface-container-low flex items-center justify-center flex-shrink-0">
+<img alt="Company" class="w-10 h-10 object-contain" data-alt="clean minimalist stripe payment company logo on white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBw2c0fFV5W8rp9maUxqXdJI4yx77QsUuF5l0coXTagsVw55FC9Aft7tOoK4Y0E5Rr26zN_e_Wiu1V8GJaejYG_DTuB29tl9Ps8KGGgt4xKwLUJgotKuKSG52lreJwwOI36OftYLsPr86n4Wg7h9xfmy_9hhj556i_dTL0kims6i9Y5jV1Jq0w_jCYlWxA8GwVBh6iE-o9m8jqVTl4pvHB0ai8yH9XEJ2tpL6NjJERfxVmaimdvzBqZlTIagoNudKkdmSomQ0FTnI"/>
+</div>
+<div class="flex-1">
+<div class="flex flex-wrap items-center gap-3 mb-2">
+<h3 class="font-syne text-xl font-bold text-primary group-hover:text-tertiary transition-colors">Backend Engineer (Node.js)</h3>
+<span class="px-3 py-1 rounded-full bg-tertiary/10 text-tertiary text-[10px] font-bold uppercase tracking-wider">94% Match</span>
+</div>
+<p class="text-on-surface font-epilogue font-medium mb-4 flex items-center gap-2">
+<span>Stripe</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-on-surface-variant">Remote</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-on-surface-variant">Posted 4 hours ago</span>
+</p>
+<p class="text-sm text-on-surface-variant font-body leading-relaxed max-w-2xl mb-6">
+                                        Join our core infrastructure team to build the next generation of global payment rails. You will work on high-availability systems processing billions of requests per day.
+                                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-xs font-bold">Node.js</span>
+<span class="px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-xs font-bold">AWS</span>
+<span class="px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-xs font-bold">PostgreSQL</span>
+<span class="px-4 py-1.5 rounded-full bg-surface-container-high/50 text-outline text-xs font-bold">+2 more</span>
+</div>
+</div>
+</div>
+<div class="flex md:flex-col gap-3 w-full md:w-auto">
+  <a href="job-detail.html">
+    <button class="flex-1 md:w-40 py-3 rounded-xl border border-primary text-primary font-epilogue font-bold text-sm hover:bg-primary/5 transition-all active:scale-95">View Details</button>
+  </a>
+  <button class="flex-1 md:w-40 py-3 rounded-xl bg-gradient-to-r from-primary to-primary-container text-white font-epilogue font-bold text-sm shadow-md hover:shadow-lg transition-all active:scale-95">Quick Apply</button>
+</div>
+</div>
+</div>
+<!-- Job Card 3 -->
+<div class="bg-surface-container-lowest rounded-[1.5rem] p-8 hover:bg-surface-bright transition-all duration-300 shadow-[0_8px_32px_rgba(16,53,136,0.04)] group">
+<div class="flex flex-col md:flex-row justify-between items-start gap-6">
+<div class="flex gap-6 flex-1">
+<div class="w-16 h-16 rounded-2xl bg-surface-container-low flex items-center justify-center flex-shrink-0">
+<img alt="Company" class="w-10 h-10 object-contain" data-alt="clean minimalist airbnb travel company logo on white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFTKmkWZE_QRhDfVaRBQGLd9x0kDaF_JxP3-Q4hlSc_zS0o0IoN1Tz_dGhZJSjJ4DzFMe8E3VH-D3xjWdEEl36svVp-OI7tQ_Ob1xF_RePFlSFW8u6jYI6EVT1NQqYv4HqulnC-RZKqyd1aZtc7WAuFFzvy54-PnAjB9atAQ_IG5l0AFUo_566BTC0DGxfkXwSBd0BWpYNBijX0h3aTmPlVD-Ybpz9seOTIJEc1L_UZN_Rr9ghduK2Juhj-kp_Iid5sd6cIkHq6Pw"/>
+</div>
+<div class="flex-1">
+<div class="flex flex-wrap items-center gap-3 mb-2">
+<h3 class="font-syne text-xl font-bold text-primary group-hover:text-tertiary transition-colors">Growth Marketing Lead</h3>
+<span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">72% Match</span>
+</div>
+<p class="text-on-surface font-epilogue font-medium mb-4 flex items-center gap-2">
+<span>Airbnb</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-on-surface-variant">San Francisco, CA</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-on-surface-variant">Posted Yesterday</span>
+</p>
+<p class="text-sm text-on-surface-variant font-body leading-relaxed max-w-2xl mb-6">
+                                        Help us redefine travel in the post-pandemic world. You'll lead cross-functional squads to drive user acquisition and retention through data-driven experiments.
+                                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-xs font-bold">SQL</span>
+<span class="px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-xs font-bold">A/B Testing</span>
+<span class="px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-xs font-bold">Growth Loops</span>
+<span class="px-4 py-1.5 rounded-full bg-surface-container-high/50 text-outline text-xs font-bold">+5 more</span>
+</div>
+</div>
+</div>
+<div class="flex md:flex-col gap-3 w-full md:w-auto">
+<a href="job-detail.html">
+    <button class="flex-1 md:w-40 py-3 rounded-xl border border-primary text-primary font-epilogue font-bold text-sm hover:bg-primary/5 transition-all active:scale-95">View Details</button>
+  </a><button class="flex-1 md:w-40 py-3 rounded-xl bg-gradient-to-r from-primary to-primary-container text-white font-epilogue font-bold text-sm shadow-md hover:shadow-lg transition-all active:scale-95">Quick Apply</button>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="pt-8 flex justify-center items-center gap-2">
+<button class="w-10 h-10 rounded-xl flex items-center justify-center bg-surface-container-high text-on-surface hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-xl flex items-center justify-center bg-primary text-white font-bold">1</button>
+<button class="w-10 h-10 rounded-xl flex items-center justify-center bg-surface-container-high text-on-surface hover:bg-primary/10 transition-colors">2</button>
+<button class="w-10 h-10 rounded-xl flex items-center justify-center bg-surface-container-high text-on-surface hover:bg-primary/10 transition-colors">3</button>
+<span class="px-2">...</span>
+<button class="w-10 h-10 rounded-xl flex items-center justify-center bg-surface-container-high text-on-surface hover:bg-primary/10 transition-colors">8</button>
+<button class="w-10 h-10 rounded-xl flex items-center justify-center bg-surface-container-high text-on-surface hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- FAB for AI Match -->
+<button class="fixed bottom-8 right-8 w-14 h-14 bg-tertiary text-white rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-90 transition-all z-50 group">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="absolute right-full mr-4 bg-tertiary text-white text-xs font-bold px-3 py-1.5 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none whitespace-nowrap">Auto-Match Jobs</span>
+</button>
+</body></html>

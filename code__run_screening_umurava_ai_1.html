@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&amp;family=Manrope:wght@400;500;600;700&amp;family=Epilogue:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#103588",
+                    "primary-fixed": "#dbe1ff",
+                    "inverse-on-surface": "#eff1f5",
+                    "on-tertiary": "#ffffff",
+                    "surface-dim": "#d8dade",
+                    "tertiary-container": "#612aca",
+                    "surface-container-high": "#e6e8ec",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed": "#00174c",
+                    "surface-container": "#eceef2",
+                    "surface-container-low": "#f2f4f8",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e0e3e6",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#3d5aad",
+                    "on-secondary": "#ffffff",
+                    "surface": "#f7f9fd",
+                    "surface-container-highest": "#e0e3e6",
+                    "on-background": "#181c1f",
+                    "tertiary": "#4800ad",
+                    "on-secondary-fixed": "#001551",
+                    "error-container": "#ffdad6",
+                    "primary-fixed-dim": "#b4c5ff",
+                    "tertiary-fixed-dim": "#d0bcff",
+                    "primary-container": "#2f4da0",
+                    "on-tertiary-fixed-variant": "#5516be",
+                    "secondary-container": "#718ffe",
+                    "secondary": "#3556c2",
+                    "on-primary-container": "#b3c4ff",
+                    "on-error-container": "#93000a",
+                    "outline": "#747683",
+                    "on-secondary-fixed-variant": "#143ca9",
+                    "on-surface-variant": "#444651",
+                    "secondary-fixed": "#dce1ff",
+                    "on-tertiary-fixed": "#23005c",
+                    "inverse-surface": "#2d3134",
+                    "background": "#f7f9fd",
+                    "on-tertiary-container": "#d0bbff",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#e9ddff",
+                    "outline-variant": "#c4c6d3",
+                    "surface-bright": "#f7f9fd",
+                    "on-primary-fixed-variant": "#214194",
+                    "inverse-primary": "#b4c5ff",
+                    "on-surface": "#181c1f",
+                    "on-secondary-container": "#00257c",
+                    "secondary-fixed-dim": "#b7c4ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Epilogue"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"],
+                    "brand": ["Syne"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-sidebar {
+            backdrop-filter: blur(12px);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .ai-gradient {
+            background: linear-gradient(135deg, #103588 0%, #2f4da0 100%);
+        }
+        .ai-glow {
+            box-shadow: 0 0 20px rgba(72, 0, 173, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased no-scrollbar">
+<!-- SideNavBar Shell -->
+<!-- SideNavBar (260px) -->
+<aside class="w-[260px] h-screen fixed left-0 top-0 bg-slate-50/80 backdrop-blur-xl flex flex-col p-6 space-y-8 z-50 border-r-0">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-[#103588] rounded-lg flex items-center justify-center">
+<img alt="Umurava Logo" class="w-8 h-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDnDP96E1CdmsEP8uawCsgkaoKAfsIto0JXhuCrFsU96N_K7QXknMATb2hC7zQx_ty-Muy7PpNe9gvsitPtAGG78hDU0OlwbAIIr4lVTerS_bSShgT6B_Y8oxn-OfTgPiL4jSTya1tBU1zR-AHJd2GIzK7Tco7ivIu289eqeq8-1PHGTaQesajtfjEHtiJPcBNAMryz1OyGcyJCp9acupSY-TalyHYFyk6zM8iBtSHxBoTXW8b-YpSAoATxNzq5j5o754wvVw2OjU"/>
+</div>
+<div>
+<h1 class="text-xl font-bold font-syne text-[#103588] leading-tight">Umurava AI</h1>
+<p class="text-[10px] font-epilogue uppercase tracking-tight text-slate-500 font-semibold">Talent Screener</p>
+</div>
+</div>
+<nav class="flex-1 flex flex-col space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-[#103588] font-semibold bg-white/50 rounded-lg transition-all scale-95 active:scale-90 duration-200" href="./code__dashboard_umurava_ai_1.html">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-epilogue text-sm tracking-tight">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all"  href="./code__jobs_list.html">
+    
+    <span class="material-symbols-outlined" data-icon="work">work</span>
+    
+        <span class="font-epilogue text-sm tracking-tight">Jobs</span>
+    
+</a>
+<!-- <a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="font-epilogue text-sm tracking-tight">Talent Pool</span>
+</a> -->
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="./code__interview_list.html">
+<span class="material-symbols-outlined" data-icon="video_chat">video_chat</span>
+<span class="font-epilogue text-sm tracking-tight">Interviews</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="./code__reports_analytics_umurava_ai_2.html">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-epilogue text-sm tracking-tight">Reports</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 hover:text-primary hover:bg-slate-50 transition-colors group" href="./code__screening_results_umurava_ai_1.html">
+<span class="material-symbols-outlined">psychology</span>
+<span class="font-headline tracking-tight">Screening Results</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="./code__settings_umurava_ai_1.html">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-epilogue text-sm tracking-tight">Settings</span>
+</a>
+</nav>
+<div class="pt-6 mt-auto border-t border-slate-200/50 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-epilogue text-sm tracking-tight">Support</span>
+</a>
+<div class="flex items-center gap-3 px-4 py-4 mt-2">
+<img alt="Recruiter Avatar" class="w-10 h-10 rounded-full object-cover border-2 border-white shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVt_4X9ngiCMfIWCkl5P5N_tpkYFt7SUzOPK5VujhP0tshyOJOo0nArrm2vnUIqOiqlFgRAg2Pm0r5YVfnhc4DJYwqOlUrtd-i0iiAjdkvAuAdiRCg6Jc0C2bFh6suC7hwlrJL4chU8shREImFSNBoHHztRxAuDQY-VlHFOVWfFcuZRFE-Z1xE3IdzUMdSJath4MKQDHdWd_zXYJ_p-k7YvvTz1SQMt9w-HHbPxP4mjAIN5k6Q5zYIzGnN7EAmiUh1snFizqmE3Ek"/>
+<div class="flex flex-col">
+<span class="text-sm font-bold font-epilogue tracking-tight truncate">Marcus Chen</span>
+<span class="text-[10px] text-slate-400 font-medium">Head of Recruitment</span>
+</div>
+<a href="./code__login_umurava_ai_1.html">
+
+    <button class="ml-auto text-slate-400 hover:text-error transition-colors">
+        
+        <span class="material-symbols-outlined" data-icon="logout">logout</span>
+    </button>
+</a>
+</div>
+</div>
+</aside>
+<!-- TopNavBar Shell -->
+<header class="sticky top-0 z-40 flex items-center justify-between px-8 ml-[260px] w-[calc(100%-260px)] h-16 bg-white/70 dark:bg-slate-950/70 backdrop-blur-xl">
+<div class="flex items-center gap-8">
+<div class="relative w-64">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xl">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-slate-50 dark:bg-slate-900 border-none rounded-lg text-sm focus:ring-2 focus:ring-blue-100 transition-all" placeholder="Search candidates..." type="text"/>
+</div>
+<div class="flex gap-6 text-sm font-medium">
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-all opacity-80 hover:opacity-100" href="#">Direct Hires</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-all opacity-80 hover:opacity-100" href="#">Contractors</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold text-blue-700 bg-blue-50 hover:bg-blue-100 transition-all">
+<span>Invite Team</span>
+</button>
+<div class="flex items-center gap-2 px-2">
+<button class="p-2 text-slate-500 hover:bg-slate-100 rounded-full transition-all">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-slate-500 hover:bg-slate-100 rounded-full transition-all">
+<span class="material-symbols-outlined">history_edu</span>
+</button>
+</div>
+<img alt="Recruiter Profile" class="w-10 h-10 rounded-full object-cover ring-2 ring-slate-100" data-alt="professional recruiter headshot with a friendly expression and clean corporate background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9Z4p30LJ-uPNA3HG9205IDjfcgTGBvT7s0eQui0-gwW984vyCLc9tFvPCkMcBEuiw_zNG73H1WrDL_gzO1I_SJqdo5CxH0XVZGB61ZHiu0vfoEYEK6smij7wGZI3tbEgxxEoOwMaDN2BsrGrfKdh-4BbmY8SDpp80H_7rdYhOjKoYGs8XXrabojZTEKyWKKdhl5pDcspZB59PMC0Hd8dmtoUZjCXBZJLUHxdjyMF1xgralOD1cRUQkMO9iFd1QBbB2PsxYKW9UrI"/>
+</div>
+</header>
+<!-- Main Content -->
+<main class="ml-[260px] min-h-[calc(100vh-64px)] p-12">
+<div class="max-w-[680px] mx-auto space-y-8">
+<!-- Breadcrumb & Header -->
+<div class="space-y-4">
+<nav class="flex items-center gap-2 text-xs font-semibold text-slate-400 tracking-wider uppercase">
+<a class="hover:text-primary transition-colors" href="#">Jobs</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Senior UX Designer</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary-container">AI Screening</span>
+</nav>
+<h2 class="text-4xl font-extrabold font-brand tracking-tight text-on-surface">Configure AI Screening ✦</h2>
+<p class="text-on-surface-variant text-lg">Define parameters to let Umurava AI identify your top matches among 142 applicants.</p>
+</div>
+<!-- Job Summary Card -->
+<div class="p-6 rounded-[1.5rem] bg-surface-container-lowest shadow-[0_8px_32px_rgba(16,53,136,0.04)] flex items-center gap-6">
+<div class="w-16 h-16 rounded-2xl bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl text-primary">design_services</span>
+</div>
+<div>
+<h3 class="text-xl font-bold font-brand text-on-surface">Senior Product Designer</h3>
+<div class="flex gap-4 mt-1 text-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">location_on</span> Remote</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">schedule</span> Full-time</span>
+</div>
+</div>
+</div>
+<!-- Configuration Section -->
+<div class="space-y-6">
+<!-- Source Toggle -->
+<div class="space-y-3">
+<label class="text-sm font-bold text-on-surface uppercase tracking-wider">Candidate Source</label>
+<div class="grid grid-cols-3 gap-3 p-1.5 bg-surface-container-low rounded-xl">
+<button class="px-4 py-2.5 rounded-lg text-sm font-semibold transition-all ai-gradient text-white shadow-sm">Platform</button>
+<button class="px-4 py-2.5 rounded-lg text-sm font-semibold transition-all hover:bg-white text-on-surface-variant">Uploaded</button>
+<button class="px-4 py-2.5 rounded-lg text-sm font-semibold transition-all hover:bg-white text-on-surface-variant">Both</button>
+</div>
+</div>
+<!-- Shortlist Size -->
+<div class="space-y-3">
+<label class="text-sm font-bold text-on-surface uppercase tracking-wider">Shortlist Size</label>
+<div class="flex gap-4">
+<button class="flex-1 px-4 py-3 rounded-xl border-2 border-primary bg-primary/5 flex flex-col items-center gap-1">
+<span class="text-lg font-bold text-primary font-brand">10</span>
+<span class="text-[10px] font-bold text-primary tracking-widest uppercase">Candidates</span>
+</button>
+<button class="flex-1 px-4 py-3 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-all flex flex-col items-center gap-1 border-2 border-transparent">
+<span class="text-lg font-bold text-on-surface font-brand">20</span>
+<span class="text-[10px] font-bold text-on-surface-variant tracking-widest uppercase">Candidates</span>
+</button>
+</div>
+</div>
+<!-- Advanced Weighting -->
+<div class="p-6 rounded-[1.5rem] bg-surface-container-low space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary">tune</span>
+<span class="font-bold text-on-surface">Advanced Weighting</span>
+</div>
+<div class="w-10 h-5 bg-tertiary rounded-full relative flex items-center px-1">
+<div class="w-3.5 h-3.5 bg-white rounded-full ml-auto"></div>
+</div>
+</div>
+<div class="space-y-4 pt-2">
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold text-on-surface-variant">
+<span>Technical Skills</span>
+<span class="text-tertiary">85%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-tertiary rounded-full w-[85%]"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold text-on-surface-variant">
+<span>Experience Level</span>
+<span class="text-tertiary">60%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-tertiary rounded-full w-[60%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Gemini Banner -->
+<div class="p-4 rounded-2xl bg-tertiary/10 flex items-center gap-4 border-2 border-tertiary/20">
+<div class="w-10 h-10 rounded-full bg-tertiary flex items-center justify-center text-white shrink-0">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div>
+<p class="text-sm font-bold text-tertiary font-brand leading-none">Powered by Gemini AI</p>
+<p class="text-xs text-on-tertiary-fixed-variant mt-1">Utilizing advanced LLM capabilities for objective, high-precision talent assessment.</p>
+</div>
+</div>
+<!-- Progress Mock (Loading State Overlay Style) -->
+<div class="p-8 rounded-[1.5rem] bg-surface-container-highest/50 border border-outline-variant/30 relative overflow-hidden">
+<div class="absolute inset-0 bg-white/20 backdrop-blur-[2px]"></div>
+<div class="relative space-y-6">
+<div class="flex items-center justify-between">
+<h4 class="font-bold text-on-surface">Screening in progress...</h4>
+<span class="text-sm font-bold text-primary font-brand">34%</span>
+</div>
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full ai-gradient rounded-full w-[34%] shadow-[0_0_12px_rgba(16,53,136,0.3)]"></div>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-3 text-sm text-primary">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span class="font-medium">Analyzing 47 applicants...</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-on-surface opacity-80">
+<div class="w-4 h-4 border-2 border-primary border-t-transparent rounded-full animate-spin"></div>
+<span class="font-medium">Scoring candidates based on JD requirements...</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-slate-400">
+<span class="material-symbols-outlined text-[18px]">circle</span>
+<span class="font-medium">Generating AI explanations...</span>
+</div>
+</div>
+</div>
+</div>
+<!-- CTA -->
+<div class="pt-6">
+<button class="w-full py-5 rounded-[1.5rem] ai-gradient text-white text-xl font-extrabold font-brand flex items-center justify-center gap-3 shadow-xl hover:shadow-primary/20 transition-all hover:-translate-y-1 active:translate-y-0">
+                        Start Screening 
+                        <span class="material-symbols-outlined font-bold">arrow_forward</span>
+</button>
+<p class="text-center text-xs text-on-surface-variant font-medium mt-4">Average screening time: 1 min 20 sec</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Subtle BG pattern -->
+<div class="fixed inset-0 pointer-events-none z-[-1] opacity-[0.02] overflow-hidden">
+<svg height="100%" width="100%">
+<pattern height="40" id="dots" patternunits="userSpaceOnUse" width="40" x="0" y="0">
+<circle cx="2" cy="2" fill="#103588" r="1"></circle>
+</pattern>
+<rect fill="url(#dots)" height="100%" width="100%"></rect>
+</svg>
+</div>
+</body></html>

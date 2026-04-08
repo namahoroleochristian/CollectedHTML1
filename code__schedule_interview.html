@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Schedule Interview | Umurava AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&amp;family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;family=Epilogue:wght@400;700&amp;family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#c4c6d3",
+                        "on-primary-container": "#b3c4ff",
+                        "surface-container-high": "#e6e8ec",
+                        "on-secondary-fixed": "#001551",
+                        "on-primary-fixed-variant": "#214194",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "inverse-on-surface": "#eff1f5",
+                        "tertiary-fixed": "#e9ddff",
+                        "surface-bright": "#f7f9fd",
+                        "primary-fixed": "#dbe1ff",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#d8dade",
+                        "surface-container-highest": "#e0e3e6",
+                        "secondary-fixed": "#dce1ff",
+                        "secondary": "#3556c2",
+                        "on-secondary-fixed-variant": "#143ca9",
+                        "on-primary-fixed": "#00174c",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed": "#23005c",
+                        "primary": "#103588",
+                        "inverse-primary": "#b4c5ff",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#d0bcff",
+                        "on-secondary-container": "#00257c",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#d0bbff",
+                        "on-background": "#181c1f",
+                        "surface-container-low": "#f2f4f8",
+                        "on-surface": "#181c1f",
+                        "secondary-container": "#718ffe",
+                        "outline": "#747683",
+                        "surface-container": "#eceef2",
+                        "tertiary": "#4800ad",
+                        "secondary-fixed-dim": "#b7c4ff",
+                        "background": "#f7f9fd",
+                        "primary-container": "#2f4da0",
+                        "inverse-surface": "#2d3134",
+                        "surface-tint": "#3d5aad",
+                        "error-container": "#ffdad6",
+                        "surface": "#f7f9fd",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#5516be",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#444651",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#612aca",
+                        "surface-variant": "#e0e3e6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Epilogue"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; background-color: #f7f9fd; color: #181c1f; }
+        h1, h2, h3, .syne { font-family: 'Syne', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .ghost-border { border: 1px solid rgba(116, 118, 131, 0.15); }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- SideNavBar Shell -->
+<!-- SideNavBar (260px) -->
+<aside class="w-[260px] h-screen fixed left-0 top-0 bg-slate-50/80 backdrop-blur-xl flex flex-col p-6 space-y-8 z-50 border-r-0">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-[#103588] rounded-lg flex items-center justify-center">
+<img alt="Umurava Logo" class="w-8 h-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDnDP96E1CdmsEP8uawCsgkaoKAfsIto0JXhuCrFsU96N_K7QXknMATb2hC7zQx_ty-Muy7PpNe9gvsitPtAGG78hDU0OlwbAIIr4lVTerS_bSShgT6B_Y8oxn-OfTgPiL4jSTya1tBU1zR-AHJd2GIzK7Tco7ivIu289eqeq8-1PHGTaQesajtfjEHtiJPcBNAMryz1OyGcyJCp9acupSY-TalyHYFyk6zM8iBtSHxBoTXW8b-YpSAoATxNzq5j5o754wvVw2OjU"/>
+</div>
+<div>
+<h1 class="text-xl font-bold font-syne text-[#103588] leading-tight">Umurava AI</h1>
+<p class="text-[10px] font-epilogue uppercase tracking-tight text-slate-500 font-semibold">Talent Screener</p>
+</div>
+</div>
+<nav class="flex-1 flex flex-col space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-[#103588] font-semibold bg-white/50 rounded-lg transition-all scale-95 active:scale-90 duration-200" href="./code__dashboard_umurava_ai_1.html">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-epilogue text-sm tracking-tight">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all"  href="./code__jobs_list.html">
+    
+    <span class="material-symbols-outlined" data-icon="work">work</span>
+    
+        <span class="font-epilogue text-sm tracking-tight">Jobs</span>
+    
+</a>
+<!-- <a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="font-epilogue text-sm tracking-tight">Talent Pool</span>
+</a> -->
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="./code__interview_list.html">
+<span class="material-symbols-outlined" data-icon="video_chat">video_chat</span>
+<span class="font-epilogue text-sm tracking-tight">Interviews</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="./code__reports_analytics_umurava_ai_2.html">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-epilogue text-sm tracking-tight">Reports</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 hover:text-primary hover:bg-slate-50 transition-colors group" href="./code__screening_results_umurava_ai_1.html">
+<span class="material-symbols-outlined">psychology</span>
+<span class="font-headline tracking-tight">Screening Results</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="./code__settings_umurava_ai_1.html">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-epilogue text-sm tracking-tight">Settings</span>
+</a>
+</nav>
+<div class="pt-6 mt-auto border-t border-slate-200/50 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-[#103588] hover:bg-slate-200/50 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-epilogue text-sm tracking-tight">Support</span>
+</a>
+<div class="flex items-center gap-3 px-4 py-4 mt-2">
+<img alt="Recruiter Avatar" class="w-10 h-10 rounded-full object-cover border-2 border-white shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVt_4X9ngiCMfIWCkl5P5N_tpkYFt7SUzOPK5VujhP0tshyOJOo0nArrm2vnUIqOiqlFgRAg2Pm0r5YVfnhc4DJYwqOlUrtd-i0iiAjdkvAuAdiRCg6Jc0C2bFh6suC7hwlrJL4chU8shREImFSNBoHHztRxAuDQY-VlHFOVWfFcuZRFE-Z1xE3IdzUMdSJath4MKQDHdWd_zXYJ_p-k7YvvTz1SQMt9w-HHbPxP4mjAIN5k6Q5zYIzGnN7EAmiUh1snFizqmE3Ek"/>
+<div class="flex flex-col">
+<span class="text-sm font-bold font-epilogue tracking-tight truncate">Marcus Chen</span>
+<span class="text-[10px] text-slate-400 font-medium">Head of Recruitment</span>
+</div>
+<a href="./code__login_umurava_ai_1.html">
+
+    <button class="ml-auto text-slate-400 hover:text-error transition-colors">
+        
+        <span class="material-symbols-outlined" data-icon="logout">logout</span>
+    </button>
+</a>
+</div>
+</div>
+</aside>
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 w-full z-40 bg-white/80 backdrop-blur-xl flex items-center justify-between px-8 h-16 ml-[260px] pr-[280px]">
+<div class="flex items-center gap-8">
+<h1 class="font-['Syne'] font-bold text-xl text-blue-900 tracking-tighter">Umurava AI</h1>
+<nav class="hidden md:flex gap-6 items-center">
+<a class="text-slate-500 hover:text-blue-600 transition-colors font-['DM_Sans'] text-sm font-medium" href="#">Candidates</a>
+<a class="text-blue-700 font-bold border-b-2 border-blue-700 pb-4 translate-y-2 font-['DM_Sans'] text-sm" href="#">Interviews</a>
+<a class="text-slate-500 hover:text-blue-600 transition-colors font-['DM_Sans'] text-sm font-medium" href="#">Reports</a>
+<a class="text-slate-500 hover:text-blue-600 transition-colors font-['DM_Sans'] text-sm font-medium" href="#">Calendar</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex gap-2 mr-4">
+<button class="p-2 text-slate-400 hover:bg-slate-50 rounded-lg transition-all">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-slate-400 hover:bg-slate-50 rounded-lg transition-all">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+<button class="bg-gradient-to-r from-primary to-primary-container text-white px-5 py-2 rounded-lg text-sm font-bold shadow-md hover:opacity-90 transition-all">
+                Schedule Interview
+            </button>
+<img alt="Recruiter Profile" class="w-10 h-10 rounded-full object-cover ring-2 ring-white" data-alt="Professional portrait of a recruiter in a modern office, smiling with a confident expression, soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcUJf1Zp65UpGJVY-SRi0-_goP9owSRbAZjp3IkZ5x3DKhHXEDVflEzdRQgBLX-vMyk_v3DSh9ZoeypbMw_qZde4stiyQwZRg52RjftCxB_w5vXTJ-tDeccB2GSh-Y724FlEFgN4UietBPegHBTrvrE1sbtyV6z_52qrqtqR39f53OhjuunySBbhdY-PGeDzBY6whsBruIuxb97oKVcXO40wffkwy116UBfFva_Ttz43Eqiekg6Pn8XPAszdCG2KqCeAogauk5F-g"/>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-[260px] pt-24 pb-20 px-8 min-h-screen">
+<div class="max-w-[700px] mx-auto">
+<!-- Page Header -->
+<div class="mb-10 text-center">
+<h2 class="text-4xl font-extrabold tracking-tight text-primary mb-2">Schedule Interview</h2>
+<p class="text-slate-500 font-medium">Define the screening path for your next top talent.</p>
+</div>
+<div class="space-y-8">
+<!-- Section 1: Candidate Selection -->
+<section class="bg-surface-container-lowest rounded-[2rem] p-8 shadow-[0_8px_32px_rgba(16,53,136,0.04)]">
+<div class="flex items-center gap-3 mb-6">
+<span class="w-8 h-8 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-xs">1</span>
+<h3 class="text-lg font-bold text-on-surface syne">Candidate Selection</h3>
+</div>
+<div class="relative group">
+<div class="flex items-center gap-4 p-4 bg-surface-container-high rounded-xl ring-2 ring-transparent focus-within:ring-primary/20 transition-all">
+<img alt="Sarah Chen" class="w-12 h-12 rounded-full object-cover" data-alt="Headshot of a professional young woman with dark hair, smiling warmly, minimalist neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx72V8G2CQO4eqyXiTNKabpna8pperrlZayAqVCXbez77wmltVoC95M-0YcDnKPCV-E_9UBrVUlAg5q0Dl8QlqwFzCQXhU1oyLbv_CV1gf1O4XnYCWv7PRTpSW13JkdFJTGkyi5b9n7akWTYG9s2O7T1toajFvtTw-3AsS1cpKwVy4jcy6zudgQ-9APhq_DJl3P6OCBcKNGxcO2TJhvxXNkqGvj8fOhDag1ClhKdxhXhKmfzDgacdpPvdftXP76gCCCeaXop743Oo"/>
+<div class="flex-1">
+<label class="block text-[10px] uppercase tracking-wider text-slate-500 font-bold mb-0.5">Active Selection</label>
+<p class="text-on-surface font-bold text-lg">Sarah Chen</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">expand_more</span>
+</div>
+<div class="absolute inset-y-0 right-12 flex items-center pr-4 text-xs text-blue-600 font-bold uppercase tracking-tighter">Senior Frontend Engineer</div>
+</div>
+</section>
+<!-- Section 2: Interview Type -->
+<section class="bg-surface-container-lowest rounded-[2rem] p-8 shadow-[0_8px_32px_rgba(16,53,136,0.04)]">
+<div class="flex items-center gap-3 mb-6">
+<span class="w-8 h-8 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-xs">2</span>
+<h3 class="text-lg font-bold text-on-surface syne">Interview Configuration</h3>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<!-- AI-Led Card -->
+<div class="relative cursor-pointer group">
+<input checked="" class="peer hidden" id="ai_led" name="interview_type" type="radio"/>
+<label class="block p-6 rounded-2xl border-2 border-transparent bg-slate-50 peer-checked:bg-white peer-checked:border-tertiary peer-checked:shadow-xl transition-all h-full" for="ai_led">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed text-tertiary flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<h4 class="font-bold text-lg mb-1 syne">AI-Led Interview</h4>
+<p class="text-sm text-slate-500 leading-relaxed">Automated screening with real-time AI transcription &amp; analysis.</p>
+<div class="mt-4 flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="text-[10px] font-black uppercase tracking-widest text-tertiary">Recommended</span>
+</div>
+</label>
+</div>
+<!-- Human-Led Card -->
+<div class="relative cursor-pointer group">
+<input class="peer hidden" id="human_led" name="interview_type" type="radio"/>
+<label class="block p-6 rounded-2xl border-2 border-transparent bg-slate-50 peer-checked:bg-white peer-checked:border-primary peer-checked:shadow-xl transition-all h-full" for="human_led">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-primary flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">person</span>
+</div>
+<h4 class="font-bold text-lg mb-1 syne">Human-Led</h4>
+<p class="text-sm text-slate-500 leading-relaxed">Traditional one-on-one video call via Umurava platform.</p>
+</label>
+</div>
+</div>
+<!-- AI Configuration Detail -->
+<div class="space-y-6 pt-6 border-t border-slate-100">
+<div class="grid grid-cols-2 gap-6">
+<div>
+<label class="block text-xs font-black uppercase tracking-widest text-slate-500 mb-3">Assessment Focus</label>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-lg bg-tertiary text-white text-xs font-bold transition-all">Technical</button>
+<button class="px-4 py-2 rounded-lg bg-surface-container-high text-slate-600 text-xs font-bold hover:bg-slate-200 transition-all">Behavioral</button>
+<button class="px-4 py-2 rounded-lg bg-surface-container-high text-slate-600 text-xs font-bold hover:bg-slate-200 transition-all">Mixed</button>
+</div>
+</div>
+<div>
+<label class="block text-xs font-black uppercase tracking-widest text-slate-500 mb-3">Default Duration</label>
+<div class="bg-surface-container-high px-4 py-2 rounded-lg flex items-center justify-between">
+<span class="text-sm font-bold text-on-surface">30 Minutes</span>
+<span class="material-symbols-outlined text-slate-400 text-sm">schedule</span>
+</div>
+</div>
+</div>
+<div>
+<label class="block text-xs font-black uppercase tracking-widest text-slate-500 mb-3">Custom AI Context / Questions</label>
+<textarea class="w-full bg-surface-container-high border-none rounded-xl p-4 text-sm focus:ring-2 focus:ring-tertiary/20 min-h-[120px] placeholder:text-slate-400" placeholder="Paste specific project requirements or specific questions you want the AI to explore during the session..."></textarea>
+</div>
+</div>
+</section>
+<!-- Section 3: Schedule -->
+<section class="bg-surface-container-lowest rounded-[2rem] p-8 shadow-[0_8px_32px_rgba(16,53,136,0.04)]">
+<div class="flex items-center gap-3 mb-6">
+<span class="w-8 h-8 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-xs">3</span>
+<h3 class="text-lg font-bold text-on-surface syne">Scheduling Details</h3>
+</div>
+<div class="grid grid-cols-2 gap-6 mb-6">
+<div>
+<label class="block text-xs font-black uppercase tracking-widest text-slate-500 mb-2">Interview Date</label>
+<div class="relative">
+<input class="w-full bg-surface-container-high border-none rounded-xl py-3 px-4 text-sm font-bold focus:ring-2 focus:ring-primary/20 cursor-pointer" type="text" value="Oct 24, 2024"/>
+<span class="material-symbols-outlined absolute right-4 top-3 text-slate-400">calendar_month</span>
+</div>
+</div>
+<div>
+<label class="block text-xs font-black uppercase tracking-widest text-slate-500 mb-2">Starting At</label>
+<div class="relative">
+<input class="w-full bg-surface-container-high border-none rounded-xl py-3 px-4 text-sm font-bold focus:ring-2 focus:ring-primary/20 cursor-pointer" type="text" value="10:30 AM"/>
+<span class="material-symbols-outlined absolute right-4 top-3 text-slate-400">expand_more</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-6">
+<div>
+<label class="block text-xs font-black uppercase tracking-widest text-slate-500 mb-2">Timezone</label>
+<div class="relative">
+<select class="w-full bg-surface-container-high border-none rounded-xl py-3 px-4 text-sm font-bold focus:ring-2 focus:ring-primary/20 appearance-none">
+<option>(GMT+02:00) Central Africa Time</option>
+<option>(GMT-05:00) Eastern Standard Time</option>
+<option>(GMT+00:00) Greenwich Mean Time</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-3 text-slate-400 pointer-events-none">public</span>
+</div>
+</div>
+<div>
+<label class="block text-xs font-black uppercase tracking-widest text-slate-500 mb-2">Extended Duration</label>
+<div class="relative">
+<select class="w-full bg-surface-container-high border-none rounded-xl py-3 px-4 text-sm font-bold focus:ring-2 focus:ring-primary/20 appearance-none">
+<option>30 Minutes (Standard)</option>
+<option>45 Minutes</option>
+<option>60 Minutes</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-3 text-slate-400 pointer-events-none">timer</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Notifications -->
+<section class="bg-surface-container-lowest rounded-[2rem] p-8 shadow-[0_8px_32px_rgba(16,53,136,0.04)]">
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-xs">4</span>
+<h3 class="text-lg font-bold text-on-surface syne">Candidate Notification</h3>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+<span class="ml-3 text-xs font-bold text-slate-500 uppercase tracking-widest">Send email invite</span>
+</label>
+</div>
+<div class="rounded-xl border border-dashed border-slate-200 p-6 bg-slate-50/50">
+<div class="flex items-center justify-between mb-4">
+<span class="text-xs font-bold text-slate-500">Preview: Interview Invitation</span>
+<button class="text-primary text-xs font-bold hover:underline">Edit Template</button>
+</div>
+<div class="space-y-3 text-sm text-slate-600 leading-relaxed">
+<p>Hi <strong class="text-on-surface">Sarah</strong>,</p>
+<p>You've been invited to an AI-led technical assessment for the <strong class="text-on-surface">Senior Frontend Engineer</strong> position at Umurava.</p>
+<p class="p-4 bg-white rounded-lg shadow-sm font-mono text-[13px] border-l-4 border-tertiary">
+                                📅 Oct 24, 2024 | 10:30 AM CAT<br/>
+                                🔗 https://umurava.ai/i/v3-sarah-chen
+                            </p>
+</div>
+<div class="mt-4 flex items-center gap-2 text-blue-600 text-[10px] font-black uppercase tracking-tighter">
+<span class="material-symbols-outlined text-sm">auto_awesome</span>
+                            AI analysis will start immediately upon entry
+                        </div>
+</div>
+</section>
+<!-- Footer Actions -->
+<div class="flex items-center justify-between pt-6 border-t border-slate-200/50">
+<a class="text-slate-500 font-bold text-sm hover:text-red-500 transition-colors px-4 py-2" href="#">Cancel</a>
+<div class="flex gap-4">
+<button class="px-8 py-4 bg-gradient-to-br from-primary to-primary-container text-white rounded-2xl font-bold syne shadow-xl shadow-primary/20 hover:scale-[1.02] active:scale-[0.98] transition-all">
+                            Schedule Interview
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Map Context Decorator (Subtle) -->
+<div class="fixed bottom-0 right-0 w-64 h-64 opacity-5 pointer-events-none -z-10 overflow-hidden">
+<img alt="World Map Texture" class="grayscale" data-alt="Monochrome world map texture with clean vector lines and subtle dot patterns for data visualization background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBX3PtXZLK9rIe9_Tv5xUp5VEjovO9JVwGVcaMy7J2W6SpSv-Ty8SfzqQ42fuL3VXcCvqbpj8ckUNl1LIqgcET9_GF5kglAXEt8XZ7xNRvhRRTrUimcKaPnDfq6DmH4hIpziaiH50-Wg8Lj78KmIT4V-3_CNseEQPCRIlHhYmLUMf4DnMgz2LQA_8yxM9jJqVxPB6Z-KJ-zqXV5gr8_E5RMF83OCtQ1kaQUTCBi8rmMdel0VEKAUKi015h-Cd-SSE9O1vhCc9NOfBg"/>
+</div>
+</body></html>
